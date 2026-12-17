@@ -2,7 +2,6 @@
 
 Modelo de clasificación que, a partir de la evaluación inicial de enfermería en urgencias pediátricas, predice la **prioridad de triaje (Baja, Media o Alta)**. Sirve para **detectar registros incoherentes** y **apoyar al personal nuevo**.
 
-> ⚠️ Los datos son **sintéticos y con finalidad docente**: 1.000 registros simulados, sin pacientes reales. Proyecto realizado en el Grado en Ingeniería de la Salud (Universidad de Sevilla).
 
 **Pregunta:** ¿qué prioridad recibirá un niño a partir de su evaluación inicial? Para responderla se usan el triángulo de evaluación pediátrica, las constantes vitales, las escalas, los antecedentes y el motivo de consulta.
 
