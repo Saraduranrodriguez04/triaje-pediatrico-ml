@@ -1,0 +1,1001 @@
+id_episodio,forma_llegada,turno_llegada,edad_meses,sexo,motivo_consulta,horas_evolucion,enfermedad_cronica_compleja,vacunacion_al_dia,visitas_urgencias_30d,antitermico_previo,triangulo_evaluacion,temperatura_c,frecuencia_cardiaca_lpm,frecuencia_respiratoria_rpm,saturacion_o2_pct,signos_deshidratacion,dolor_escala,hoja_triaje_papel,prioridad
+410001,PROP,Tarde,35,Niño,Fiebre,103.2,No,Sí,0,No administrado,Un lado alterado,39.5,129,33,99.0,Leves,5,,Alta
+410002,PROP,Noche,20,Niña,Fiebre,20.8,Sí,Sí,0,No administrado,Dos o más lados alterados,39.2,152,39,99.0,Leves,6,,Alta
+410003,PROP,Tarde,33,Niño,Vómitos o diarrea,12.1,No,Sí,1,Sin fiebre referida,Estable,37.0,118,28,99.0,Moderados-graves,4,,Media
+410004,PROP,Mañana,69,Niña,Dificultad respiratoria,,No,Sí,1,No administrado,Estable,39.2,105,29,98.0,Ausentes,3,,Media
+410005,PROP,Mañana,34,Niño,Dolor abdominal,19.7,No,Sí,0,Sin fiebre referida,Estable,36.9,99,22,99.0,,5,,Baja
+410006,PROP,Tarde,41,Niño,Fiebre,94.3,No,Sí,1,Administrado,Un lado alterado,38.6,129,28,98.0,Leves,4,,Alta
+410007,PROP,Tarde,30,Niña,Vómitos o diarrea,25.2,No,No,0,Administrado,Estable,39.8,145,29,,Leves,2,,Media
+410008,PROP,Noche,35,Niño,Vómitos o diarrea,9.0,No,Sí,0,Sin fiebre referida,Estable,37.2,101,21,99.0,Leves,3,,Baja
+410009,DAP,Tarde,15,Niña,Fiebre,21.7,No,Sí,0,Administrado,Estable,39.7,137,32,99.0,Ausentes,2,,Media
+410010,PROP,Mañana,18,Niña,Vómitos o diarrea,9.7,No,Sí,0,Administrado,Estable,38.6,140,38,97.0,Moderados-graves,5,,Media
+410011,PROP,Noche,23,Niña,Fiebre,42.5,Sí,Sí,0,No administrado,Estable,39.2,108,27,97.0,Ausentes,1,,Media
+410012,PROP,Mañana,21,Niño,Dificultad respiratoria,,No,Sí,0,No administrado,Un lado alterado,38.3,122,41,99.0,Ausentes,2,,Media
+410013,PROP,Tarde,4,Niño,Dificultad respiratoria,17.4,No,Sí,1,No administrado,Estable,38.8,150,61,96.0,Ausentes,0,HT-6760,Media
+410014,PROP,Tarde,7,Niña,Fiebre,47.6,No,Sí,0,Administrado,Estable,39.7,146,44,97.0,Ausentes,1,,Baja
+410015,PROP,Noche,42,Niño,Traumatismo,2.5,No,Sí,0,Sin fiebre referida,Estable,37.3,76,22,98.0,Ausentes,3,,Baja
+410016,PROP,Noche,5,Niña,Vómitos o diarrea,,No,Sí,0,Administrado,Estable,39.6,161,43,,Leves,2,,Media
+410017,PROP,Tarde,10,Niña,Fiebre,14.2,No,Sí,0,No administrado,Estable,38.0,140,34,99.0,Ausentes,3,,Baja
+410018,DAP,Tarde,12,Niña,Dificultad respiratoria,9.7,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,135,50,96.0,Leves,0,,Alta
+410019,DAP,Tarde,25,Niña,Vómitos o diarrea,32.0,No,No,0,Administrado,Estable,38.8,115,28,97.0,,5,,Baja
+410020,PROP,Mañana,34,Niña,Dificultad respiratoria,7.4,No,Sí,1,Sin fiebre referida,Un lado alterado,36.8,120,31,99.0,Ausentes,5,,Alta
+410021,PROP,Mañana,51,Niña,Fiebre,21.8,No,Sí,0,Administrado,Estable,38.3,113,24,98.0,Ausentes,0,,Baja
+410022,DAP,,35,Niña,Vómitos o diarrea,5.9,No,Sí,0,Administrado,Estable,,102,24,,Ausentes,2,,Baja
+410023,PROP,Noche,5,Niño,Traumatismo,2.6,No,Sí,0,Sin fiebre referida,Estable,36.1,143,43,97.0,Ausentes,5,,Baja
+410024,PROP,Mañana,19,Niña,Fiebre,8.8,No,Sí,0,Administrado,Estable,,151,33,97.0,Leves,1,,Media
+410025,PROP,Tarde,36,Niño,Vómitos o diarrea,,No,Sí,0,Administrado,Estable,39.4,97,24,99.0,Moderados-graves,3,,Media
+410026,PROP,Tarde,21,Niña,Fiebre,7.0,Sí,Sí,0,Administrado,Estable,38.1,135,35,,Ausentes,5,,Media
+410027,PROP,Noche,4,Niña,Dificultad respiratoria,19.8,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.3,173,79,91.0,Leves,5,,Alta
+410028,PROP,Tarde,88,Niño,Traumatismo,,Sí,No,0,Sin fiebre referida,Dos o más lados alterados,36.4,100,23,99.0,Ausentes,5,,Alta
+410029,PROP,Noche,26,Niño,Vómitos o diarrea,32.0,No,Sí,0,Administrado,Estable,39.1,127,31,99.0,Leves,8,,Media
+410030,PROP,Tarde,19,Niña,Fiebre,2.6,Sí,No,0,No administrado,Estable,39.4,120,35,99.0,Ausentes,1,,Baja
+410031,PROP,Noche,32,Niña,Dificultad respiratoria,26.4,No,Sí,0,No administrado,Un lado alterado,39.9,137,35,98.0,Leves,1,HT-3492,Alta
+410032,PROP,Noche,10,Niña,Dificultad respiratoria,2.2,No,No,0,Sin fiebre referida,Un lado alterado,37.2,150,65,97.0,Ausentes,0,,Alta
+410033,PROP,Tarde,100,Niño,Dificultad respiratoria,3.4,No,Sí,0,Sin fiebre referida,Estable,36.8,88,19,99.0,Ausentes,5,,Baja
+410034,PROP,Noche,10,Niño,Fiebre,15.9,No,Sí,0,No administrado,Estable,38.2,147,36,99.0,Ausentes,0,,Baja
+410035,PROP,Tarde,79,Niña,Dificultad respiratoria,30.1,Sí,Sí,0,Sin fiebre referida,Un lado alterado,36.9,103,30,95.0,Ausentes,3,,Alta
+410036,PROP,Noche,16,Niña,Fiebre,2.0,No,Sí,0,No administrado,Estable,38.5,128,34,99.0,Ausentes,2,,Baja
+410037,PROP,Noche,79,Niña,Vómitos o diarrea,38.3,No,Sí,0,Administrado,Estable,39.2,77,20,98.0,Ausentes,0,,Baja
+410038,PROP,Tarde,5,Niña,Vómitos o diarrea,37.8,No,Sí,0,No administrado,Un lado alterado,40.6,178,47,97.0,Moderados-graves,4,,Alta
+410039,DAP,Mañana,41,Niño,Fiebre,8.2,No,Sí,0,No administrado,Estable,38.0,88,18,97.0,Ausentes,0,,Baja
+410040,DAP,Tarde,45,Niño,Fiebre,39.9,No,Sí,0,No administrado,Estable,39.2,90,19,99.0,Ausentes,0,,Baja
+410041,PROP,Mañana,64,Niño,Dolor abdominal,41.9,No,Sí,0,Sin fiebre referida,Estable,37.4,94,20,98.0,Ausentes,3,,Baja
+410042,PROP,Noche,17,Niño,Dificultad respiratoria,26.6,No,Sí,0,No administrado,Dos o más lados alterados,38.6,158,47,95.0,Leves,3,HT-6815,Alta
+410043,PROP,Noche,139,Niño,Traumatismo,2.5,No,Sí,0,Sin fiebre referida,Estable,36.8,80,21,98.0,Ausentes,5,,Baja
+410044,PROP,Noche,115,Niña,Erupción cutánea,19.6,No,Sí,0,Sin fiebre referida,Estable,36.8,76,21,97.0,Ausentes,1,,Baja
+410045,PROP,Noche,11,Niño,Vómitos o diarrea,30.0,No,Sí,0,Sin fiebre referida,Estable,37.2,123,34,97.0,Ausentes,3,,Baja
+410046,DAP,Mañana,7,Niño,Dificultad respiratoria,33.0,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.8,143,68,95.0,Ausentes,2,,Alta
+410047,PROP,Noche,31,Niña,Fiebre,17.1,No,Sí,0,Administrado,Estable,39.5,118,24,98.0,Ausentes,1,,Baja
+410048,PROP,Mañana,22,Niña,Fiebre,25.7,No,Sí,0,Administrado,Estable,38.7,97,30,99.0,Leves,4,,Baja
+410049,PROP,Mañana,15,Niño,Vómitos o diarrea,,No,No,0,Administrado,Un lado alterado,39.0,138,33,97.0,Ausentes,1,,Media
+410050,DAP,Mañana,50,Niño,Vómitos o diarrea,11.8,No,No,1,Sin fiebre referida,Estable,37.5,116,17,98.0,Moderados-graves,1,,Media
+410051,DAP,Tarde,4,Niño,Fiebre,54.6,No,Sí,0,Administrado,Estable,38.7,141,37,98.0,Ausentes,3,,Baja
+410052,PROP,Noche,44,Niña,Traumatismo,0.8,No,Sí,0,Sin fiebre referida,Estable,37.4,95,18,98.0,Ausentes,1,,Baja
+410053,PROP,Noche,98,Niño,Fiebre,,No,Sí,0,No administrado,Estable,38.7,82,20,98.0,Ausentes,2,,Baja
+410054,PROP,Tarde,35,Niño,Fiebre,26.7,No,No,1,No administrado,Estable,38.1,106,27,98.0,Ausentes,3,,Baja
+410055,PROP,Tarde,11,Niño,Fiebre,47.3,No,No,0,No administrado,Dos o más lados alterados,39.1,167,40,99.0,Leves,4,,Alta
+410056,PROP,Tarde,17,Niña,Dificultad respiratoria,20.9,No,Sí,0,No administrado,Un lado alterado,39.7,144,48,99.0,Leves,5,HT-8832,Alta
+410057,PROP,Mañana,69,Niño,Vómitos o diarrea,21.8,No,Sí,0,Sin fiebre referida,Estable,37.1,105,23,99.0,Leves,5,,Media
+410058,PROP,,64,Niño,Vómitos o diarrea,6.0,No,No,0,Sin fiebre referida,Estable,36.9,79,11,98.0,Ausentes,3,,Baja
+410059,PROP,Noche,46,Niño,Fiebre,26.4,No,Sí,0,Administrado,Un lado alterado,39.2,125,24,98.0,,8,,Alta
+410060,PROP,Mañana,37,Niña,Traumatismo,2.6,No,Sí,0,Sin fiebre referida,Estable,37.0,87,21,99.0,Ausentes,4,,Baja
+410061,PROP,Mañana,23,Niño,Fiebre,,No,Sí,0,No administrado,Un lado alterado,39.3,140,26,97.0,Leves,4,,Alta
+410062,PROP,Noche,90,Niña,Erupción cutánea,8.9,No,No,0,Sin fiebre referida,Estable,36.5,69,19,98.0,Ausentes,0,,Baja
+410063,PROP,Mañana,30,Niño,Fiebre,13.7,No,Sí,0,Administrado,Estable,39.1,120,20,99.0,Ausentes,1,,Baja
+410064,PROP,Tarde,43,Niño,Fiebre,27.1,No,Sí,0,Administrado,Estable,38.8,92,19,98.0,Ausentes,4,,Baja
+410065,PROP,Noche,42,Niña,Fiebre,13.6,No,Sí,1,Administrado,Estable,36.9,68,24,99.0,Ausentes,3,HT-8000,Baja
+410066,PROP,Mañana,7,Niño,Fiebre,,No,Sí,0,No administrado,Estable,39.0,131,37,98.0,Ausentes,1,,Baja
+410067,PROP,Tarde,28,Niño,Vómitos o diarrea,11.3,No,Sí,0,Sin fiebre referida,Estable,36.6,106,21,,Leves,0,,Baja
+410068,PROP,Tarde,18,Niño,Dificultad respiratoria,24.8,No,No,1,Sin fiebre referida,Estable,37.0,133,43,98.0,Ausentes,2,,Media
+410069,PROP,Tarde,42,Niño,Erupción cutánea,36.7,No,Sí,0,Sin fiebre referida,Estable,,81,22,99.0,Ausentes,0,,Baja
+410070,PROP,Tarde,33,Niño,Vómitos o diarrea,13.5,No,Sí,0,Sin fiebre referida,Estable,36.7,97,19,98.0,Ausentes,0,,Baja
+410071,PROP,Noche,14,Niño,Traumatismo,1.9,Sí,Sí,1,Sin fiebre referida,Un lado alterado,37.1,147,37,97.0,Ausentes,6,,Alta
+410072,PROP,Noche,47,Niña,Fiebre,3.6,No,Sí,0,No administrado,Estable,38.8,93,29,99.0,Leves,4,,Media
+410073,PROP,Tarde,22,Niña,Fiebre,25.3,No,Sí,0,Administrado,Estable,38.9,143,32,99.0,Leves,1,,Baja
+410074,PROP,Mañana,79,Niño,Dolor abdominal,4.5,No,Sí,0,Sin fiebre referida,Estable,37.1,94,17,98.0,Ausentes,4,,Baja
+410075,DAP,Mañana,26,Niña,Fiebre,29.3,No,Sí,0,Administrado,Estable,38.6,129,30,97.0,Leves,0,,Baja
+410076,PROP,Tarde,8,Niña,Fiebre,21.3,No,Sí,0,Administrado,Estable,38.1,137,47,99.0,Ausentes,3,,Baja
+410077,PROP,Tarde,26,Niño,Fiebre,81.5,No,Sí,0,No administrado,Estable,37.9,114,30,98.0,Leves,2,,Baja
+410078,PROP,Tarde,10,Niña,Dificultad respiratoria,10.1,No,Sí,1,Sin fiebre referida,Un lado alterado,37.5,155,58,97.0,Leves,0,,Alta
+410079,PROP,Tarde,50,Niño,Traumatismo,5.4,No,Sí,0,Sin fiebre referida,Estable,37.2,86,18,99.0,Ausentes,1,,Baja
+410080,PROP,Tarde,5,Niña,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Un lado alterado,37.2,150,67,93.0,Ausentes,5,,Alta
+410081,PROP,Mañana,50,Niño,Traumatismo,9.9,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,113,20,97.0,Ausentes,4,,Media
+410082,PROP,Mañana,5,Niño,Traumatismo,3.7,No,Sí,0,Sin fiebre referida,Estable,36.9,150,47,99.0,Ausentes,7,HT-0683,Media
+410083,PROP,Mañana,9,Niño,Erupción cutánea,11.1,No,Sí,0,Sin fiebre referida,Estable,36.2,121,40,98.0,Ausentes,3,,Baja
+410084,PROP,Mañana,43,Niño,Vómitos o diarrea,4.0,No,Sí,0,No administrado,Estable,39.0,111,22,98.0,Leves,0,,Baja
+410085,PROP,Tarde,35,Niña,Fiebre,7.0,No,Sí,0,No administrado,Estable,37.9,120,20,98.0,Ausentes,1,,Baja
+410086,PROP,Noche,77,Niña,Dificultad respiratoria,12.0,No,Sí,0,Sin fiebre referida,Un lado alterado,37.0,90,36,94.0,,2,,Alta
+410087,PROP,Tarde,58,Niño,Fiebre,,No,Sí,0,No administrado,Estable,38.6,87,16,,Ausentes,1,,Baja
+410088,PROP,Mañana,1,Niño,Erupción cutánea,7.3,No,Sí,0,Sin fiebre referida,Estable,36.5,144,50,99.0,,1,,Baja
+410089,PROP,Mañana,12,Niña,Fiebre,12.5,No,Sí,0,Administrado,Estable,38.8,139,39,99.0,Ausentes,5,,Baja
+410090,PROP,Mañana,46,Niño,Fiebre,20.2,No,Sí,0,No administrado,Estable,37.7,112,24,98.0,Ausentes,4,,Baja
+410091,PROP,Mañana,22,Niña,Fiebre,13.9,No,Sí,0,No administrado,Estable,38.2,122,26,97.0,Ausentes,1,,Baja
+410092,PROP,Mañana,12,Niño,Vómitos o diarrea,6.1,No,Sí,1,Sin fiebre referida,Estable,36.7,152,35,98.0,Moderados-graves,3,,Media
+410093,PROP,Mañana,2,Niña,Dificultad respiratoria,,No,Sí,0,No administrado,Estable,39.1,145,55,98.0,Ausentes,2,,Media
+410094,PROP,Mañana,4,Niño,Dificultad respiratoria,26.3,No,Sí,0,Sin fiebre referida,Estable,36.3,145,57,98.0,Ausentes,3,,Baja
+410095,DAP,Noche,57,Niño,Dificultad respiratoria,18.3,No,Sí,0,Sin fiebre referida,Estable,37.6,92,30,98.0,Ausentes,1,,Media
+410096,PROP,Tarde,6,Niño,Vómitos o diarrea,7.4,No,Sí,0,No administrado,Estable,38.9,159,43,98.0,Leves,3,,Baja
+410097,PROP,Tarde,50,Niño,Erupción cutánea,16.8,No,Sí,0,Sin fiebre referida,Estable,36.6,79,19,98.0,Ausentes,0,,Baja
+410098,PROP,Mañana,46,Niña,Dificultad respiratoria,7.6,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,114,29,99.0,Ausentes,1,,Media
+410099,PROP,Noche,37,Niño,Traumatismo,2.8,No,Sí,0,Sin fiebre referida,Estable,36.5,110,27,99.0,Ausentes,7,,Media
+410100,PROP,Tarde,147,Niño,Vómitos o diarrea,5.2,No,Sí,0,No administrado,Estable,38.4,78,18,98.0,Ausentes,1,,Baja
+410101,PROP,Tarde,33,Niño,Fiebre,27.4,No,No,0,Administrado,Estable,39.1,128,27,98.0,Ausentes,3,,Baja
+410102,PROP,Noche,43,Niña,Fiebre,15.4,No,No,0,No administrado,Un lado alterado,37.8,115,24,98.0,Ausentes,3,,Media
+410103,PROP,Tarde,4,Niña,Dificultad respiratoria,66.4,No,Sí,0,Sin fiebre referida,Estable,37.0,133,45,,Ausentes,3,,Baja
+410104,PROP,Tarde,18,Niño,Fiebre,12.6,No,Sí,0,Administrado,Estable,39.0,138,32,98.0,Ausentes,3,,Baja
+410105,PROP,Tarde,45,Niña,Traumatismo,10.9,Sí,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.2,122,25,99.0,Ausentes,6,,Alta
+410106,PROP,Tarde,131,Niña,Vómitos o diarrea,9.3,Sí,Sí,2,Administrado,Estable,39.7,100,22,99.0,Ausentes,2,,Media
+410107,PROP,Noche,26,Niño,Fiebre,13.7,Sí,Sí,0,No administrado,Estable,39.3,141,29,99.0,Leves,2,,Media
+410108,SEM,Tarde,5,Niña,Vómitos o diarrea,11.2,Sí,Sí,1,No administrado,Dos o más lados alterados,39.3,181,51,98.0,Moderados-graves,3,HT-2448,Alta
+410109,PROP,Tarde,32,Niño,Dificultad respiratoria,9.5,No,Sí,0,Administrado,Estable,38.6,109,29,99.0,Ausentes,0,,Baja
+410110,PROP,Noche,31,Niño,Erupción cutánea,20.5,No,Sí,0,Sin fiebre referida,Estable,36.8,94,25,97.0,Ausentes,0,HT-5635,Baja
+410111,PROP,Noche,55,Niño,Fiebre,32.7,No,No,0,No administrado,Estable,37.4,94,16,98.0,Ausentes,1,,Baja
+410112,DAP,Mañana,32,Niño,Dificultad respiratoria,4.4,No,Sí,0,Sin fiebre referida,Estable,37.3,100,29,99.0,Ausentes,1,,Baja
+410113,DAP,Mañana,0,Niño,Traumatismo,6.9,No,Sí,0,Sin fiebre referida,Estable,37.1,150,43,98.0,Ausentes,2,,Baja
+410114,DAP,Mañana,40,Niño,Vómitos o diarrea,,No,Sí,0,Sin fiebre referida,Estable,37.0,110,24,,Ausentes,0,,Baja
+410115,PROP,Mañana,1,Niño,Fiebre,7.3,No,Sí,0,Administrado,Estable,38.0,146,44,98.0,Leves,1,,Alta
+410116,PROP,Noche,15,Niña,Vómitos o diarrea,6.0,No,Sí,0,Sin fiebre referida,Estable,36.7,115,28,97.0,Ausentes,1,,Baja
+410117,PROP,Mañana,29,Niña,Dificultad respiratoria,23.7,No,Sí,0,No administrado,Un lado alterado,38.8,128,41,93.0,Ausentes,2,,Alta
+410118,PROP,Tarde,20,Niño,Dificultad respiratoria,53.4,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,130,45,98.0,Leves,4,,Alta
+410119,DAP,Tarde,59,Niño,Dolor abdominal,11.1,No,Sí,0,Sin fiebre referida,Estable,36.7,87,32,97.0,Ausentes,7,,Alta
+410120,PROP,Mañana,72,Niño,Dolor abdominal,7.3,No,Sí,0,Sin fiebre referida,Estable,37.4,75,17,98.0,,6,,Baja
+410121,SEM,Noche,72,Niña,Traumatismo,0.5,No,Sí,0,Sin fiebre referida,Estable,37.2,72,25,96.0,Ausentes,5,,Media
+410122,DAP,,39,Niña,Traumatismo,1.4,No,No,0,Sin fiebre referida,Estable,37.3,111,26,98.0,Ausentes,8,,Media
+410123,PROP,Noche,43,Niño,Traumatismo,2.0,No,Sí,0,Sin fiebre referida,Estable,37.2,108,27,98.0,Ausentes,5,,Baja
+410124,PROP,Noche,43,Niña,Dificultad respiratoria,13.5,No,No,0,No administrado,Estable,38.9,117,26,98.0,Ausentes,5,,Baja
+410125,PROP,Tarde,15,Niña,Erupción cutánea,,Sí,Sí,0,Sin fiebre referida,Estable,37.5,130,37,97.0,Ausentes,0,,Baja
+410126,PROP,Mañana,21,Niño,Vómitos o diarrea,11.8,Sí,No,0,Administrado,Estable,39.5,132,33,99.0,Ausentes,2,,Media
+410127,PROP,Tarde,21,Niño,Dificultad respiratoria,,No,Sí,1,Sin fiebre referida,Dos o más lados alterados,37.3,132,46,96.0,Moderados-graves,3,,Alta
+410128,PROP,Noche,163,Niña,Fiebre,3.9,No,No,1,Administrado,Estable,38.6,92,18,99.0,Ausentes,4,HT-5197,Baja
+410129,PROP,Tarde,22,Niño,Fiebre,36.4,No,Sí,1,No administrado,Estable,40.1,122,28,98.0,Leves,1,,Baja
+410130,PROP,Noche,7,Niño,Dificultad respiratoria,8.8,No,Sí,1,Sin fiebre referida,Un lado alterado,37.3,147,53,97.0,Moderados-graves,4,,Alta
+410131,PROP,Mañana,35,Niño,Fiebre,,No,Sí,0,Administrado,Estable,38.9,101,31,98.0,Ausentes,3,,Baja
+410132,PROP,Tarde,10,Niña,Vómitos o diarrea,5.2,No,Sí,1,Sin fiebre referida,Estable,36.5,143,34,96.0,Ausentes,4,,Baja
+410133,PROP,Tarde,14,Niña,Dolor abdominal,16.0,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.5,157,37,96.0,Ausentes,8,,Alta
+410134,PROP,Tarde,11,Niño,Fiebre,,No,Sí,0,No administrado,Estable,39.4,149,37,,Leves,0,,Baja
+410135,PROP,Tarde,48,Niña,Fiebre,87.9,No,No,0,No administrado,Estable,38.7,107,20,99.0,Ausentes,2,,Baja
+410136,PROP,Mañana,66,Niño,Vómitos o diarrea,9.9,No,Sí,0,Sin fiebre referida,Estable,,85,18,98.0,Ausentes,4,,Baja
+410137,PROP,Noche,93,Niño,Vómitos o diarrea,9.7,No,Sí,0,Sin fiebre referida,Estable,36.5,94,21,99.0,Ausentes,3,,Baja
+410138,DAP,Tarde,11,Niño,Fiebre,28.7,No,Sí,0,Administrado,Estable,40.7,157,40,98.0,Leves,1,,Media
+410139,PROP,Tarde,77,Niña,Vómitos o diarrea,36.1,No,No,0,Sin fiebre referida,Estable,37.3,92,20,99.0,Leves,2,,Baja
+410140,PROP,Tarde,5,Niño,Fiebre,38.7,No,Sí,1,Administrado,Estable,39.4,175,43,99.0,Ausentes,5,,Media
+410141,PROP,Tarde,45,Niña,Fiebre,61.2,No,Sí,0,Administrado,Estable,38.3,110,20,98.0,Leves,5,HT-6828,Media
+410142,SEM,Tarde,22,Niña,Traumatismo,3.0,No,Sí,0,Sin fiebre referida,Un lado alterado,37.0,123,36,98.0,Ausentes,5,,Alta
+410143,PROP,Tarde,3,Niña,Dificultad respiratoria,,No,Sí,0,No administrado,Estable,38.2,137,65,92.0,Ausentes,0,,Alta
+410144,PROP,Noche,16,Niño,Fiebre,9.6,No,Sí,0,Administrado,Estable,,118,27,97.0,Leves,0,,Baja
+410145,PROP,Noche,77,Niña,Erupción cutánea,17.2,No,Sí,0,Sin fiebre referida,Estable,37.1,74,14,98.0,Ausentes,1,,Baja
+410146,PROP,Tarde,6,Niño,Erupción cutánea,11.3,No,Sí,0,Sin fiebre referida,Estable,37.3,132,39,99.0,Ausentes,2,,Baja
+410147,PROP,Tarde,46,Niña,Vómitos o diarrea,18.8,No,Sí,0,Sin fiebre referida,Estable,36.5,77,22,,Leves,2,,Baja
+410148,SEM,Mañana,44,Niña,Fiebre,13.5,No,Sí,0,No administrado,Estable,38.2,87,22,99.0,Ausentes,5,,Media
+410149,PROP,Noche,18,Niña,Fiebre,9.7,No,Sí,0,No administrado,Estable,39.5,114,34,99.0,Leves,0,,Media
+410150,PROP,Mañana,67,Niña,Traumatismo,,No,Sí,0,Sin fiebre referida,Estable,37.1,90,21,98.0,Ausentes,2,,Baja
+410151,PROP,Tarde,6,Niña,Fiebre,10.3,No,Sí,0,Administrado,Un lado alterado,39.3,186,51,,Leves,3,,Alta
+410152,PROP,Tarde,41,Niña,Traumatismo,2.9,No,Sí,0,Sin fiebre referida,Estable,36.4,97,24,98.0,Ausentes,3,,Baja
+410153,PROP,Tarde,92,Niña,Fiebre,,No,Sí,0,Administrado,Estable,38.0,108,16,98.0,Ausentes,4,,Baja
+410154,PROP,Tarde,17,Niña,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Estable,36.3,115,41,99.0,Ausentes,6,,Media
+410155,PROP,Tarde,20,Niño,Dificultad respiratoria,16.3,No,Sí,1,Sin fiebre referida,Dos o más lados alterados,37.3,134,45,98.0,Ausentes,6,,Alta
+410156,DAP,Mañana,54,Niño,Dificultad respiratoria,20.0,No,Sí,0,Sin fiebre referida,Estable,36.1,111,25,99.0,Ausentes,3,,Baja
+410157,PROP,Tarde,32,Niña,Dificultad respiratoria,22.8,No,Sí,1,Sin fiebre referida,Estable,36.6,106,32,98.0,Ausentes,4,,Media
+410158,PROP,Mañana,38,Niño,Vómitos o diarrea,31.7,No,Sí,0,Administrado,Estable,38.6,116,19,97.0,,1,HT-2515,Baja
+410159,PROP,Mañana,58,Niño,Fiebre,31.0,No,Sí,0,Administrado,Estable,37.8,103,17,99.0,Ausentes,2,,Baja
+410160,PROP,Noche,13,Niño,Fiebre,36.7,No,Sí,0,No administrado,Estable,38.4,131,35,98.0,,1,,Media
+410161,PROP,Mañana,13,Niña,Dificultad respiratoria,5.1,No,Sí,0,Sin fiebre referida,Un lado alterado,36.3,147,52,94.0,Leves,5,,Alta
+410162,PROP,Noche,89,Niño,Dificultad respiratoria,19.3,No,Sí,0,No administrado,Estable,39.1,106,26,95.0,Ausentes,3,,Media
+410163,PROP,Noche,29,Niña,Fiebre,26.7,Sí,Sí,1,No administrado,Estable,,106,27,99.0,Ausentes,1,,Media
+410164,PROP,Mañana,8,Niño,Vómitos o diarrea,13.7,No,No,0,Sin fiebre referida,Estable,37.6,145,42,98.0,Leves,2,,Baja
+410165,PROP,Mañana,39,Niño,Traumatismo,,No,No,0,Sin fiebre referida,Estable,37.0,118,19,98.0,Ausentes,2,,Baja
+410166,PROP,Noche,128,Niña,Dolor abdominal,47.8,No,Sí,0,Sin fiebre referida,Estable,36.9,85,19,,Leves,4,,Baja
+410167,PROP,Tarde,10,Niño,Fiebre,17.8,No,Sí,0,Administrado,Estable,39.0,144,40,98.0,Ausentes,4,,Baja
+410168,SEM,Tarde,20,Niño,Fiebre,19.8,No,Sí,1,Administrado,Estable,38.8,137,30,99.0,Leves,6,,Media
+410169,PROP,Mañana,14,Niño,Dificultad respiratoria,,No,Sí,0,No administrado,Estable,37.8,119,50,97.0,Ausentes,3,,Media
+410170,PROP,Tarde,108,Niño,Dolor abdominal,15.6,No,Sí,0,Sin fiebre referida,Estable,37.0,70,17,99.0,Ausentes,6,HT-6924,Baja
+410171,PROP,Tarde,13,Niña,Fiebre,,No,Sí,0,Administrado,Estable,38.1,124,37,99.0,Ausentes,1,,Baja
+410172,PROP,Mañana,70,Niño,Dificultad respiratoria,41.3,No,Sí,0,Sin fiebre referida,Estable,36.3,87,30,97.0,Ausentes,1,,Media
+410173,PROP,Tarde,21,Niño,Fiebre,47.7,No,Sí,0,Administrado,Estable,38.3,120,32,97.0,Leves,3,,Baja
+410174,PROP,Tarde,68,Niña,Traumatismo,4.6,No,Sí,0,Sin fiebre referida,Estable,36.7,79,26,98.0,Ausentes,5,,Media
+410175,PROP,Mañana,28,Niño,Vómitos o diarrea,103.6,No,Sí,1,Sin fiebre referida,Estable,36.6,81,27,99.0,Ausentes,1,,Baja
+410176,PROP,Tarde,116,Niño,Traumatismo,1.3,No,Sí,1,Sin fiebre referida,Un lado alterado,37.4,80,17,98.0,Ausentes,5,,Alta
+410177,PROP,Mañana,34,Niño,Vómitos o diarrea,13.4,No,Sí,0,Sin fiebre referida,Estable,36.9,116,23,97.0,Moderados-graves,0,,Media
+410178,PROP,Tarde,9,Niño,Vómitos o diarrea,60.5,No,Sí,1,Sin fiebre referida,Estable,36.7,161,34,98.0,Moderados-graves,5,,Media
+410179,PROP,Tarde,76,Niña,Dificultad respiratoria,7.8,No,Sí,1,Sin fiebre referida,Dos o más lados alterados,37.0,102,35,91.0,Ausentes,2,,Alta
+410180,DAP,Mañana,25,Niño,Fiebre,12.2,No,Sí,0,No administrado,Estable,38.7,105,27,98.0,Leves,1,,Media
+410181,PROP,Noche,3,Niña,Traumatismo,5.2,No,Sí,1,Sin fiebre referida,Un lado alterado,37.8,145,45,99.0,Ausentes,6,,Alta
+410182,PROP,Tarde,5,Niño,Fiebre,8.8,No,Sí,1,Administrado,Dos o más lados alterados,39.2,179,43,99.0,Leves,4,,Alta
+410183,PROP,Tarde,16,Niño,Erupción cutánea,59.3,No,Sí,0,Sin fiebre referida,Estable,,117,31,99.0,Ausentes,0,,Baja
+410184,PROP,Tarde,24,Niña,Vómitos o diarrea,8.4,Sí,Sí,0,Administrado,Un lado alterado,38.0,140,37,99.0,Leves,3,,Alta
+410185,PROP,,26,Niño,Fiebre,41.5,Sí,Sí,0,Administrado,Estable,40.2,136,27,96.0,Ausentes,2,,Media
+410186,DAP,Noche,57,Niño,Dificultad respiratoria,5.2,No,Sí,0,No administrado,Un lado alterado,39.2,112,24,99.0,Leves,3,,Media
+410187,PROP,Noche,47,Niño,Fiebre,23.0,No,Sí,0,Administrado,Estable,39.2,117,29,98.0,Ausentes,3,,Media
+410188,PROP,Mañana,21,Niña,Erupción cutánea,17.9,No,Sí,0,Sin fiebre referida,Estable,36.7,97,30,98.0,,0,,Baja
+410189,PROP,Mañana,57,Niño,Fiebre,35.3,No,No,0,Administrado,Estable,39.8,91,18,99.0,Ausentes,0,,Baja
+410190,DAP,Noche,12,Niña,Vómitos o diarrea,2.3,No,Sí,2,Sin fiebre referida,Estable,36.1,144,33,99.0,Ausentes,0,,Media
+410191,PROP,Tarde,46,Niño,Dificultad respiratoria,76.9,No,Sí,0,Sin fiebre referida,Un lado alterado,36.0,102,34,93.0,Ausentes,5,,Alta
+410192,PROP,Noche,25,Niño,Vómitos o diarrea,4.5,No,Sí,1,Sin fiebre referida,Estable,37.7,113,23,99.0,Ausentes,1,HT-2261,Baja
+410193,PROP,Tarde,39,Niño,Dificultad respiratoria,18.2,No,Sí,0,Sin fiebre referida,Estable,37.6,127,38,94.0,Ausentes,2,HT-7085,Alta
+410194,PROP,Tarde,50,Niña,Vómitos o diarrea,17.5,No,Sí,0,Sin fiebre referida,Estable,37.1,118,26,98.0,Moderados-graves,0,HT-1591,Media
+410195,PROP,Tarde,26,Niña,Fiebre,15.0,No,Sí,0,Administrado,Un lado alterado,39.8,129,28,98.0,Ausentes,2,,Media
+410196,PROP,Tarde,37,Niña,Traumatismo,3.0,No,Sí,0,Sin fiebre referida,Estable,36.8,103,24,99.0,Ausentes,5,,Baja
+410197,PROP,Mañana,2,Niña,Dificultad respiratoria,13.4,No,Sí,0,Administrado,Estable,37.9,136,62,98.0,Ausentes,3,,Media
+410198,PROP,Tarde,20,Niño,Fiebre,11.4,No,Sí,0,No administrado,Estable,38.5,114,33,,Ausentes,1,,Baja
+410199,PROP,Tarde,12,Niña,Dificultad respiratoria,32.0,No,Sí,0,Administrado,Estable,37.9,133,49,98.0,Ausentes,1,,Media
+410200,PROP,Tarde,51,Niña,Vómitos o diarrea,7.6,No,Sí,0,Administrado,Estable,37.9,73,24,99.0,Ausentes,0,,Baja
+410201,PROP,Tarde,26,Niña,Fiebre,191.9,No,Sí,1,Administrado,Estable,39.6,122,29,99.0,Ausentes,1,,Baja
+410202,PROP,Tarde,44,Niño,Fiebre,10.6,No,Sí,0,Administrado,Estable,,94,26,99.0,Ausentes,3,,Baja
+410203,PROP,Mañana,26,Niña,Fiebre,,No,Sí,1,Administrado,Dos o más lados alterados,39.1,130,33,98.0,Leves,0,,Alta
+410204,PROP,Noche,6,Niña,Fiebre,27.5,No,Sí,0,Administrado,Estable,39.1,128,43,98.0,Ausentes,4,,Baja
+410205,PROP,Tarde,135,Niña,Traumatismo,1.0,No,Sí,0,Sin fiebre referida,Estable,,79,18,98.0,Ausentes,6,,Media
+410206,PROP,Noche,56,Niño,Fiebre,24.9,No,Sí,1,Administrado,Estable,38.6,82,14,99.0,,0,,Baja
+410207,PROP,Mañana,10,Niño,Fiebre,81.6,No,Sí,0,Administrado,Estable,37.5,125,45,,Ausentes,1,,Baja
+410208,PROP,Tarde,11,Niña,Erupción cutánea,17.9,No,Sí,0,Sin fiebre referida,Estable,37.0,110,35,96.0,Ausentes,0,,Baja
+410209,PROP,Mañana,89,Niña,Erupción cutánea,4.2,No,Sí,1,Sin fiebre referida,Estable,37.1,67,13,99.0,Ausentes,0,,Baja
+410210,PROP,Tarde,88,Niño,Traumatismo,3.7,No,Sí,0,Sin fiebre referida,Estable,36.2,92,21,98.0,Ausentes,4,,Baja
+410211,PROP,Tarde,39,Niña,Erupción cutánea,12.9,No,Sí,1,Sin fiebre referida,Estable,37.4,109,20,99.0,Ausentes,1,,Baja
+410212,DAP,Tarde,49,Niña,Vómitos o diarrea,5.5,No,Sí,0,Administrado,Estable,37.9,88,18,99.0,Ausentes,2,,Baja
+410213,PROP,Noche,1,Niña,Vómitos o diarrea,12.3,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.8,162,50,97.0,Leves,2,HT-4937,Alta
+410214,PROP,Tarde,31,Niño,Traumatismo,9.3,No,No,0,Sin fiebre referida,Un lado alterado,37.1,132,30,99.0,Ausentes,9,,Alta
+410215,PROP,Mañana,26,Niño,Traumatismo,3.7,No,Sí,0,Sin fiebre referida,Estable,37.2,88,27,99.0,Ausentes,6,,Baja
+410216,DAP,Mañana,10,Niña,Vómitos o diarrea,15.0,No,Sí,0,No administrado,Estable,38.7,148,43,97.0,Ausentes,0,,Baja
+410217,DAP,Noche,130,Niña,Dificultad respiratoria,28.2,No,Sí,0,Sin fiebre referida,Estable,37.4,89,29,94.0,Ausentes,2,,Alta
+410218,PROP,Tarde,58,Niña,Vómitos o diarrea,14.9,No,Sí,0,Administrado,Estable,38.4,92,21,99.0,Ausentes,4,,Baja
+410219,PROP,Mañana,56,Niña,Vómitos o diarrea,47.5,No,Sí,0,Sin fiebre referida,Estable,37.3,110,21,98.0,Leves,1,,Baja
+410220,PROP,Tarde,46,Niña,Vómitos o diarrea,10.7,Sí,Sí,0,Administrado,Dos o más lados alterados,40.4,135,22,98.0,Leves,3,,Alta
+410221,PROP,Mañana,34,Niña,Fiebre,14.7,No,Sí,0,Administrado,Estable,39.1,132,24,99.0,Ausentes,1,HT-6807,Media
+410222,PROP,Tarde,60,Niño,Traumatismo,1.6,Sí,Sí,1,Sin fiebre referida,Estable,36.8,90,20,99.0,Ausentes,5,,Media
+410223,PROP,Noche,7,Niño,Dificultad respiratoria,57.5,No,Sí,0,Sin fiebre referida,Estable,36.9,139,55,98.0,Ausentes,5,,Media
+410224,PROP,Noche,39,Niño,Traumatismo,2.6,No,Sí,1,Sin fiebre referida,Estable,37.5,119,23,99.0,Ausentes,5,,Media
+410225,PROP,Mañana,13,Niño,Dificultad respiratoria,91.6,No,Sí,0,Sin fiebre referida,Estable,36.8,133,49,97.0,Ausentes,3,,Media
+410226,PROP,Noche,167,Niño,Dolor abdominal,18.9,No,Sí,0,Sin fiebre referida,Estable,37.0,84,12,98.0,Ausentes,8,,Media
+410227,PROP,Tarde,45,Niño,Dificultad respiratoria,3.8,No,Sí,0,Sin fiebre referida,Estable,35.8,94,32,94.0,Ausentes,3,,Media
+410228,PROP,Tarde,22,Niño,Dificultad respiratoria,38.8,No,Sí,0,Administrado,Estable,38.3,108,40,97.0,Ausentes,3,,Baja
+410229,PROP,Tarde,59,Niño,Traumatismo,2.1,No,Sí,0,Sin fiebre referida,Estable,36.9,86,12,98.0,Ausentes,5,,Baja
+410230,PROP,Noche,27,Niño,Vómitos o diarrea,,No,Sí,1,Administrado,Estable,38.4,122,30,98.0,Ausentes,3,,Baja
+410231,PROP,Mañana,70,Niña,Dolor abdominal,16.3,No,Sí,0,Sin fiebre referida,Un lado alterado,36.7,105,19,97.0,Ausentes,9,HT-3025,Alta
+410232,SEM,Tarde,8,Niña,Dificultad respiratoria,73.6,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.4,158,65,95.0,Ausentes,2,,Alta
+410233,PROP,Mañana,11,Niña,Dolor abdominal,13.3,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,152,39,99.0,Ausentes,5,,Media
+410234,PROP,Tarde,52,Niña,Dolor abdominal,11.2,No,Sí,0,Sin fiebre referida,Estable,36.9,85,20,98.0,Ausentes,4,,Baja
+410235,PROP,Mañana,1,Niña,Dificultad respiratoria,15.7,No,Sí,0,Sin fiebre referida,Estable,36.9,155,60,99.0,Leves,4,,Media
+410236,PROP,Tarde,53,Niño,Dificultad respiratoria,8.3,No,Sí,0,No administrado,Estable,39.3,111,26,98.0,Ausentes,5,,Baja
+410237,PROP,Noche,61,Niña,Fiebre,36.9,No,Sí,0,Administrado,Estable,39.9,93,21,98.0,Ausentes,4,,Baja
+410238,PROP,Tarde,9,Niño,Fiebre,27.5,No,Sí,0,Administrado,Estable,37.8,155,41,96.0,Ausentes,5,,Baja
+410239,PROP,Mañana,16,Niña,Erupción cutánea,22.6,Sí,Sí,0,Sin fiebre referida,Estable,37.1,102,32,99.0,Ausentes,1,,Baja
+410240,DAP,Tarde,61,Niño,Traumatismo,3.0,Sí,Sí,0,Sin fiebre referida,Estable,36.5,91,23,99.0,Ausentes,5,,Media
+410241,PROP,,32,Niño,Fiebre,31.8,No,Sí,0,Administrado,Un lado alterado,38.0,104,29,,Ausentes,3,,Media
+410242,PROP,Mañana,110,Niño,Fiebre,,No,Sí,0,Administrado,Estable,38.9,109,19,98.0,Ausentes,5,,Media
+410243,PROP,Tarde,16,Niña,Dificultad respiratoria,16.7,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.2,117,46,99.0,Leves,2,HT-4184,Alta
+410244,PROP,Mañana,11,Niña,Fiebre,35.2,No,No,1,Administrado,Estable,38.4,144,36,98.0,Leves,0,,Baja
+410245,PROP,Tarde,50,Niño,Dificultad respiratoria,27.0,No,Sí,0,Sin fiebre referida,Estable,36.5,84,27,98.0,Ausentes,2,,Baja
+410246,PROP,Noche,2,Niña,Erupción cutánea,,No,No,0,Sin fiebre referida,Estable,36.8,141,44,98.0,Ausentes,0,,Baja
+410247,PROP,Mañana,29,Niña,Vómitos o diarrea,10.0,No,Sí,0,Sin fiebre referida,Estable,36.3,112,24,98.0,Leves,3,,Baja
+410248,PROP,Mañana,21,Niño,Vómitos o diarrea,,No,No,0,No administrado,Estable,38.8,120,27,97.0,Ausentes,3,,Baja
+410249,DAP,Mañana,20,Niño,Vómitos o diarrea,5.6,No,Sí,0,Administrado,Estable,39.0,144,32,98.0,Leves,2,,Media
+410250,PROP,Noche,17,Niño,Erupción cutánea,4.2,No,Sí,0,Sin fiebre referida,Estable,37.3,97,32,99.0,Ausentes,0,,Baja
+410251,DAP,Tarde,34,Niño,Fiebre,9.3,No,Sí,1,No administrado,Estable,39.0,130,24,99.0,Ausentes,5,,Media
+410252,PROP,Tarde,7,Niña,Fiebre,,No,Sí,0,Administrado,Estable,38.4,131,37,97.0,Ausentes,3,,Baja
+410253,PROP,Noche,59,Niña,Fiebre,8.5,No,Sí,0,Administrado,Estable,38.9,101,20,97.0,Ausentes,5,,Baja
+410254,PROP,Tarde,35,Niña,Dolor abdominal,15.4,No,Sí,0,Sin fiebre referida,Estable,37.3,108,19,,Leves,5,,Media
+410255,PROP,Tarde,53,Niña,Vómitos o diarrea,48.4,No,No,0,Administrado,Estable,39.4,101,22,98.0,Ausentes,2,HT-3639,Baja
+410256,PROP,Mañana,93,Niño,Dificultad respiratoria,32.2,No,No,1,Sin fiebre referida,Un lado alterado,37.1,88,27,98.0,Leves,4,,Alta
+410257,PROP,,23,Niño,Dificultad respiratoria,17.7,No,Sí,1,Administrado,Estable,38.9,119,46,93.0,Moderados-graves,4,,Alta
+410258,PROP,Tarde,17,Niño,Fiebre,17.6,No,Sí,0,Administrado,Un lado alterado,38.1,136,37,99.0,Leves,4,,Media
+410259,PROP,Mañana,22,Niña,Fiebre,18.5,No,Sí,1,Administrado,Estable,38.6,135,30,99.0,Ausentes,2,,Baja
+410260,PROP,Noche,27,Niño,Traumatismo,3.5,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,125,35,99.0,Ausentes,10,,Alta
+410261,PROP,Noche,131,Niño,Vómitos o diarrea,18.9,Sí,Sí,0,Administrado,Estable,39.0,100,20,99.0,Ausentes,4,,Media
+410262,PROP,Tarde,45,Niño,Dolor abdominal,17.2,No,Sí,0,Sin fiebre referida,Un lado alterado,36.6,95,23,97.0,Ausentes,8,,Media
+410263,PROP,Noche,167,Niño,Dificultad respiratoria,26.7,No,Sí,0,Sin fiebre referida,Estable,,85,22,99.0,Ausentes,1,,Baja
+410264,PROP,Mañana,18,Niño,Dificultad respiratoria,9.1,No,Sí,0,Sin fiebre referida,Estable,36.5,122,42,97.0,,6,,Media
+410265,PROP,,36,Niña,Vómitos o diarrea,45.0,No,Sí,0,Administrado,Estable,39.1,126,24,98.0,Ausentes,3,,Baja
+410266,PROP,Tarde,25,Niño,Traumatismo,6.4,No,Sí,0,Sin fiebre referida,Estable,36.8,109,26,97.0,Ausentes,3,,Baja
+410267,PROP,Tarde,41,Niña,Traumatismo,8.5,No,Sí,0,Sin fiebre referida,Estable,37.2,95,23,,Ausentes,7,,Media
+410268,PROP,Mañana,43,Niño,Traumatismo,3.4,No,Sí,1,Sin fiebre referida,Estable,37.2,101,25,99.0,Ausentes,5,,Baja
+410269,PROP,Mañana,6,Niño,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Estable,37.0,111,51,98.0,Ausentes,2,,Baja
+410270,DAP,Mañana,50,Niña,Fiebre,50.0,No,Sí,0,Administrado,Un lado alterado,39.9,119,21,99.0,Ausentes,3,,Media
+410271,PROP,Tarde,26,Niña,Vómitos o diarrea,69.4,Sí,Sí,0,Sin fiebre referida,Estable,37.2,118,28,98.0,Moderados-graves,4,,Media
+410272,PROP,Mañana,40,Niña,Traumatismo,4.6,No,Sí,0,Sin fiebre referida,Estable,36.9,94,20,98.0,Ausentes,4,,Baja
+410273,PROP,,7,Niña,Dificultad respiratoria,8.5,No,Sí,0,Sin fiebre referida,Estable,36.9,132,49,,Ausentes,2,,Baja
+410274,PROP,Mañana,12,Niña,Fiebre,74.6,No,Sí,0,No administrado,Dos o más lados alterados,39.4,175,50,98.0,Leves,3,,Alta
+410275,PROP,Noche,39,Niña,Traumatismo,6.3,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,128,26,99.0,Ausentes,5,,Media
+410276,PROP,Mañana,34,Niña,Fiebre,40.8,Sí,Sí,2,No administrado,Un lado alterado,39.0,142,25,99.0,Leves,7,,Alta
+410277,PROP,Noche,12,Niña,Vómitos o diarrea,31.8,No,Sí,0,No administrado,Estable,37.7,118,36,99.0,Ausentes,2,,Baja
+410278,PROP,Mañana,19,Niño,Fiebre,21.2,No,No,0,No administrado,Estable,39.4,125,34,99.0,Leves,1,,Baja
+410279,PROP,Noche,21,Niña,Fiebre,11.4,No,Sí,0,No administrado,Dos o más lados alterados,38.1,125,34,99.0,Ausentes,3,,Alta
+410280,PROP,Noche,37,Niño,Traumatismo,6.9,No,Sí,0,Sin fiebre referida,Un lado alterado,37.0,102,31,98.0,Ausentes,3,,Media
+410281,DAP,Noche,27,Niño,Erupción cutánea,16.4,No,Sí,0,Sin fiebre referida,Estable,36.7,115,28,98.0,Ausentes,0,,Baja
+410282,PROP,Tarde,119,Niña,Fiebre,40.2,No,Sí,0,Administrado,Estable,39.1,101,18,98.0,Ausentes,2,HT-3701,Baja
+410283,PROP,Tarde,38,Niño,Dolor abdominal,11.1,No,Sí,0,Sin fiebre referida,Estable,37.3,116,24,99.0,Ausentes,3,,Baja
+410284,PROP,Noche,16,Niño,Fiebre,,No,Sí,0,No administrado,Estable,38.5,134,33,99.0,Ausentes,4,,Baja
+410285,PROP,Tarde,7,Niña,Dificultad respiratoria,6.8,No,Sí,0,Sin fiebre referida,Estable,37.2,138,60,95.0,Leves,2,,Media
+410286,PROP,Mañana,9,Niño,Dificultad respiratoria,37.3,No,Sí,0,Sin fiebre referida,Estable,36.8,124,56,97.0,Ausentes,0,,Media
+410287,PROP,Mañana,31,Niño,Vómitos o diarrea,16.6,No,Sí,0,Sin fiebre referida,Estable,36.8,108,24,98.0,Leves,0,,Baja
+410288,PROP,Mañana,3,Niño,Dificultad respiratoria,17.8,No,No,0,Administrado,Dos o más lados alterados,38.3,157,64,99.0,Leves,1,,Alta
+410289,PROP,Tarde,11,Niño,Dolor abdominal,144.8,No,Sí,0,Sin fiebre referida,Estable,36.7,121,36,99.0,Ausentes,7,,Media
+410290,DAP,Tarde,23,Niña,Fiebre,49.7,No,Sí,0,Administrado,Estable,39.8,133,34,99.0,Ausentes,1,,Media
+410291,PROP,Mañana,9,Niño,Dificultad respiratoria,15.4,No,Sí,0,No administrado,Estable,38.9,152,49,99.0,Ausentes,2,HT-4817,Baja
+410292,PROP,Mañana,4,Niña,Dificultad respiratoria,15.5,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,,156,65,96.0,Leves,0,,Alta
+410293,PROP,Tarde,12,Niño,Vómitos o diarrea,38.6,No,Sí,0,Sin fiebre referida,Estable,37.1,124,32,98.0,Leves,1,,Baja
+410294,PROP,Mañana,8,Niña,Fiebre,13.6,No,Sí,0,Administrado,Estable,38.0,137,42,99.0,Ausentes,0,,Baja
+410295,PROP,Mañana,10,Niña,Vómitos o diarrea,3.8,No,Sí,0,Sin fiebre referida,Estable,35.8,132,44,99.0,Moderados-graves,1,,Media
+410296,SEM,Tarde,86,Niña,Fiebre,32.3,Sí,Sí,1,Administrado,Dos o más lados alterados,40.1,123,19,99.0,Leves,3,,Alta
+410297,PROP,Tarde,8,Niña,Fiebre,13.1,No,Sí,0,Administrado,Estable,37.4,118,43,99.0,Ausentes,0,,Baja
+410298,PROP,Mañana,26,Niña,Fiebre,27.6,No,Sí,0,Administrado,Dos o más lados alterados,40.4,143,27,98.0,Ausentes,4,,Alta
+410299,PROP,Mañana,81,Niña,Traumatismo,7.2,No,Sí,0,Sin fiebre referida,Estable,37.5,85,19,96.0,Ausentes,2,,Baja
+410300,PROP,Mañana,58,Niña,Traumatismo,1.7,No,Sí,0,Sin fiebre referida,Estable,36.8,102,21,99.0,Ausentes,5,,Baja
+410301,PROP,Tarde,68,Niño,Fiebre,22.6,Sí,Sí,1,No administrado,Un lado alterado,37.6,108,18,97.0,Ausentes,1,,Alta
+410302,PROP,Mañana,46,Niña,Fiebre,19.4,No,Sí,0,Administrado,Estable,38.0,99,20,99.0,Ausentes,1,HT-1623,Baja
+410303,PROP,Noche,1,Niña,Traumatismo,3.3,No,Sí,0,Sin fiebre referida,Un lado alterado,36.6,162,47,98.0,Ausentes,5,HT-8417,Media
+410304,PROP,Tarde,3,Niña,Vómitos o diarrea,57.2,No,Sí,0,Sin fiebre referida,Estable,36.7,122,41,97.0,Leves,3,,Baja
+410305,PROP,Noche,19,Niño,Erupción cutánea,5.1,No,Sí,0,Sin fiebre referida,Estable,37.5,123,33,,Ausentes,2,,Baja
+410306,DAP,Mañana,114,Niña,Dificultad respiratoria,5.4,No,Sí,0,Sin fiebre referida,Un lado alterado,36.7,77,28,98.0,Ausentes,5,,Alta
+410307,PROP,Noche,0,Niño,Vómitos o diarrea,21.1,No,Sí,0,No administrado,Dos o más lados alterados,39.2,188,50,99.0,Moderados-graves,3,,Alta
+410308,PROP,,12,Niño,Erupción cutánea,15.3,No,Sí,1,Sin fiebre referida,Estable,36.7,117,32,99.0,Ausentes,0,,Baja
+410309,PROP,Noche,15,Niña,Traumatismo,3.1,No,Sí,0,Sin fiebre referida,Estable,37.1,129,34,,Ausentes,5,,Baja
+410310,DAP,Tarde,50,Niña,Traumatismo,5.0,No,Sí,0,Sin fiebre referida,Estable,37.1,103,21,,Ausentes,7,,Media
+410311,PROP,Noche,67,Niña,Traumatismo,0.7,No,Sí,0,Sin fiebre referida,Estable,37.7,91,22,99.0,Ausentes,6,,Media
+410312,PROP,Tarde,3,Niña,Vómitos o diarrea,4.4,No,No,0,No administrado,Estable,37.9,128,46,97.0,Leves,2,,Baja
+410313,PROP,Noche,43,Niño,Traumatismo,2.1,No,Sí,0,Sin fiebre referida,Estable,37.6,104,25,98.0,Ausentes,5,,Baja
+410314,PROP,Tarde,85,Niña,Dificultad respiratoria,37.7,No,Sí,0,Administrado,Estable,38.3,101,27,93.0,Ausentes,3,,Alta
+410315,PROP,Noche,3,Niño,Erupción cutánea,18.6,No,Sí,0,Sin fiebre referida,Estable,36.0,132,43,,Ausentes,3,,Baja
+410316,PROP,Mañana,110,Niño,Traumatismo,9.8,No,Sí,1,Sin fiebre referida,Estable,36.6,57,15,,,0,,Media
+410317,PROP,Noche,68,Niño,Dolor abdominal,11.2,Sí,Sí,0,Sin fiebre referida,Un lado alterado,36.5,90,18,99.0,Ausentes,4,,Media
+410318,PROP,Mañana,3,Niña,Dolor abdominal,8.6,No,No,0,Sin fiebre referida,Estable,36.7,121,49,98.0,Ausentes,6,,Baja
+410319,PROP,Tarde,47,Niño,Fiebre,8.3,No,Sí,0,Administrado,Dos o más lados alterados,38.3,120,29,99.0,Ausentes,2,,Alta
+410320,PROP,Tarde,29,Niño,Vómitos o diarrea,52.4,Sí,Sí,0,Sin fiebre referida,Estable,,122,29,99.0,Ausentes,4,,Baja
+410321,PROP,Tarde,31,Niño,Vómitos o diarrea,13.0,No,Sí,0,Administrado,Estable,39.6,127,31,99.0,Moderados-graves,2,HT-3870,Media
+410322,PROP,Noche,28,Niño,Erupción cutánea,40.8,No,Sí,0,Sin fiebre referida,Estable,37.3,88,23,99.0,Ausentes,0,,Baja
+410323,DAP,Noche,55,Niña,Dolor abdominal,12.1,No,Sí,0,Sin fiebre referida,Estable,37.5,84,15,99.0,Ausentes,3,,Baja
+410324,PROP,Noche,33,Niño,Dificultad respiratoria,23.5,Sí,Sí,1,No administrado,Estable,38.3,118,29,99.0,Ausentes,3,,Baja
+410325,PROP,Noche,15,Niño,Dificultad respiratoria,13.3,Sí,Sí,1,Sin fiebre referida,Dos o más lados alterados,36.1,138,52,99.0,Moderados-graves,4,,Alta
+410326,PROP,Mañana,30,Niño,Fiebre,20.7,No,Sí,0,Administrado,Dos o más lados alterados,,122,27,99.0,Leves,3,,Alta
+410327,DAP,Tarde,12,Niña,Dificultad respiratoria,4.3,No,Sí,0,Sin fiebre referida,Estable,37.5,123,58,,Ausentes,4,,Alta
+410328,PROP,Mañana,16,Niño,Dificultad respiratoria,3.4,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,,127,53,95.0,Ausentes,4,,Alta
+410329,PROP,Tarde,9,Niña,Dificultad respiratoria,30.4,No,Sí,0,Sin fiebre referida,Estable,37.2,149,54,96.0,Ausentes,1,,Baja
+410330,SEM,Tarde,120,Niño,Vómitos o diarrea,8.0,No,Sí,0,No administrado,Un lado alterado,40.5,111,19,98.0,Moderados-graves,2,,Alta
+410331,PROP,Tarde,67,Niño,Vómitos o diarrea,2.6,No,Sí,0,Sin fiebre referida,Estable,37.3,103,22,99.0,Leves,2,,Media
+410332,PROP,Tarde,19,Niña,Fiebre,111.7,No,Sí,0,Administrado,Estable,38.1,125,29,99.0,Ausentes,2,,Baja
+410333,PROP,Noche,37,Niño,Dificultad respiratoria,7.2,No,Sí,0,Sin fiebre referida,Estable,36.7,124,35,99.0,Ausentes,0,,Media
+410334,PROP,Noche,79,Niño,Traumatismo,6.7,No,Sí,0,Sin fiebre referida,Estable,37.2,97,30,99.0,,4,,Media
+410335,DAP,Tarde,9,Niña,Vómitos o diarrea,11.3,No,Sí,2,Sin fiebre referida,Un lado alterado,37.2,144,41,99.0,Leves,3,,Alta
+410336,PROP,Noche,28,Niño,Fiebre,88.3,No,Sí,0,No administrado,Dos o más lados alterados,38.4,133,34,99.0,Ausentes,5,,Alta
+410337,PROP,Tarde,44,Niña,Fiebre,,No,No,0,Administrado,Estable,37.8,95,19,98.0,Ausentes,1,HT-8330,Baja
+410338,PROP,Tarde,31,Niña,Fiebre,56.9,No,Sí,0,Administrado,Estable,36.7,92,25,99.0,Ausentes,3,,Baja
+410339,PROP,Noche,29,Niña,Dificultad respiratoria,46.6,No,Sí,0,Administrado,Estable,39.4,116,35,98.0,Ausentes,2,HT-9522,Media
+410340,PROP,,167,Niño,Traumatismo,1.6,No,Sí,0,Sin fiebre referida,Estable,36.1,76,20,99.0,Ausentes,4,,Baja
+410341,PROP,Tarde,23,Niño,Dificultad respiratoria,20.9,No,Sí,0,Sin fiebre referida,Estable,37.3,105,45,97.0,Ausentes,3,,Media
+410342,PROP,Mañana,160,Niño,Dificultad respiratoria,208.3,No,Sí,0,Administrado,Estable,38.6,80,27,94.0,Ausentes,1,,Media
+410343,PROP,Tarde,29,Niña,Vómitos o diarrea,96.7,No,Sí,0,Sin fiebre referida,Un lado alterado,36.6,128,34,99.0,Moderados-graves,3,,Alta
+410344,PROP,Tarde,10,Niño,Traumatismo,2.1,No,Sí,0,Sin fiebre referida,Estable,37.1,95,28,99.0,Ausentes,6,,Media
+410345,PROP,Noche,49,Niño,Dolor abdominal,46.7,No,No,0,Sin fiebre referida,Estable,36.7,121,18,97.0,Ausentes,7,,Media
+410346,PROP,Tarde,9,Niño,Vómitos o diarrea,12.5,No,Sí,0,Sin fiebre referida,Estable,36.6,139,41,97.0,Leves,4,,Baja
+410347,PROP,Tarde,43,Niño,Traumatismo,1.5,No,Sí,0,Sin fiebre referida,Estable,37.9,89,29,99.0,Ausentes,4,,Media
+410348,PROP,Noche,6,Niño,Dificultad respiratoria,38.4,No,Sí,0,Sin fiebre referida,Un lado alterado,36.7,149,56,99.0,Ausentes,0,,Media
+410349,PROP,Noche,70,Niña,Dificultad respiratoria,11.5,No,Sí,0,Sin fiebre referida,Estable,36.4,72,26,98.0,Ausentes,2,,Baja
+410350,PROP,Tarde,26,Niña,Dolor abdominal,82.4,No,Sí,0,Sin fiebre referida,Estable,36.8,109,31,98.0,Ausentes,7,,Media
+410351,PROP,Noche,16,Niña,Dificultad respiratoria,3.7,No,Sí,0,Sin fiebre referida,Estable,37.0,99,53,93.0,Ausentes,3,,Alta
+410352,PROP,Mañana,1,Niño,Dificultad respiratoria,6.1,No,Sí,0,Administrado,Estable,39.2,168,68,95.0,Ausentes,2,,Alta
+410353,PROP,Noche,13,Niña,Fiebre,9.0,No,No,0,Administrado,Un lado alterado,38.6,140,34,97.0,,1,,Media
+410354,SEM,Mañana,37,Niño,Traumatismo,4.4,No,Sí,0,Sin fiebre referida,Un lado alterado,37.4,132,27,97.0,Ausentes,4,HT-4786,Alta
+410355,PROP,Mañana,22,Niño,Dificultad respiratoria,9.2,No,Sí,0,Sin fiebre referida,Un lado alterado,37.2,124,42,,Ausentes,2,,Alta
+410356,DAP,Tarde,11,Niña,Traumatismo,4.1,No,Sí,2,Sin fiebre referida,Estable,36.6,129,39,98.0,,8,,Media
+410357,PROP,Mañana,25,Niño,Fiebre,51.6,No,Sí,0,Administrado,Estable,38.5,104,33,98.0,Ausentes,2,HT-3146,Baja
+410358,PROP,Noche,27,Niña,Vómitos o diarrea,12.7,No,Sí,1,Administrado,Estable,38.3,115,28,99.0,Ausentes,5,,Baja
+410359,DAP,Tarde,45,Niña,Erupción cutánea,66.9,No,Sí,0,Sin fiebre referida,Estable,36.8,98,19,99.0,Ausentes,0,,Baja
+410360,PROP,Tarde,30,Niño,Fiebre,1.6,No,Sí,0,Administrado,Estable,38.5,90,28,99.0,Ausentes,2,,Baja
+410361,PROP,Tarde,38,Niña,Traumatismo,2.9,No,Sí,0,Sin fiebre referida,Estable,36.6,104,24,98.0,Ausentes,5,,Baja
+410362,PROP,,20,Niño,Dificultad respiratoria,,No,Sí,0,Administrado,Estable,38.8,113,39,98.0,Ausentes,0,HT-8929,Baja
+410363,PROP,Mañana,118,Niño,Erupción cutánea,11.0,No,No,0,Sin fiebre referida,Estable,37.6,78,16,98.0,Ausentes,0,HT-8167,Baja
+410364,DAP,Mañana,19,Niña,Vómitos o diarrea,33.1,No,Sí,0,Sin fiebre referida,Estable,36.8,104,28,97.0,Leves,1,,Baja
+410365,PROP,Tarde,84,Niño,Traumatismo,4.7,No,Sí,0,Sin fiebre referida,Estable,37.0,99,25,97.0,,8,,Media
+410366,PROP,Noche,57,Niña,Traumatismo,5.1,No,Sí,0,Sin fiebre referida,Estable,36.7,84,18,99.0,Ausentes,2,HT-2136,Baja
+410367,PROP,Tarde,19,Niño,Fiebre,11.2,No,Sí,0,Administrado,Estable,37.9,121,31,98.0,Leves,0,,Baja
+410368,PROP,Mañana,118,Niña,Dolor abdominal,8.7,No,No,0,Sin fiebre referida,Estable,37.4,100,18,98.0,Ausentes,4,HT-7308,Baja
+410369,PROP,Noche,4,Niña,Dolor abdominal,12.4,No,Sí,0,Sin fiebre referida,Estable,36.7,148,45,98.0,Leves,4,,Baja
+410370,PROP,Tarde,11,Niño,Dificultad respiratoria,24.6,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.1,159,60,93.0,Ausentes,5,,Alta
+410371,PROP,Noche,11,Niña,Dificultad respiratoria,14.5,No,No,0,Sin fiebre referida,Estable,37.0,126,52,98.0,Ausentes,3,HT-8751,Media
+410372,PROP,Tarde,85,Niña,Fiebre,4.7,No,Sí,0,Administrado,Estable,,95,22,98.0,Ausentes,2,,Baja
+410373,PROP,Tarde,11,Niño,Fiebre,40.9,No,Sí,1,No administrado,Estable,,130,37,98.0,Ausentes,1,,Baja
+410374,PROP,Tarde,79,Niño,Vómitos o diarrea,17.1,No,Sí,0,Sin fiebre referida,Estable,36.9,96,19,98.0,Ausentes,4,,Baja
+410375,PROP,Tarde,45,Niña,Traumatismo,2.0,Sí,Sí,2,Sin fiebre referida,Estable,37.5,99,21,96.0,Ausentes,5,,Media
+410376,PROP,Mañana,65,Niño,Vómitos o diarrea,12.3,No,Sí,0,Administrado,Estable,40.7,104,22,,Leves,0,,Media
+410377,PROP,Tarde,47,Niña,Fiebre,7.2,No,Sí,0,No administrado,Un lado alterado,40.0,127,19,98.0,Ausentes,2,,Alta
+410378,PROP,Tarde,56,Niña,Fiebre,96.2,Sí,Sí,0,No administrado,Estable,38.1,97,22,99.0,Ausentes,4,,Baja
+410379,PROP,Mañana,14,Niña,Dificultad respiratoria,6.6,No,Sí,0,Sin fiebre referida,Estable,36.8,94,41,99.0,Ausentes,3,,Baja
+410380,PROP,Mañana,53,Niña,Fiebre,16.0,No,Sí,0,No administrado,Estable,39.4,118,29,98.0,Leves,4,,Media
+410381,PROP,Tarde,13,Niña,Vómitos o diarrea,10.9,No,Sí,0,Sin fiebre referida,Un lado alterado,36.8,139,40,99.0,Moderados-graves,1,,Media
+410382,PROP,Tarde,29,Niño,Fiebre,3.5,No,Sí,0,Administrado,Estable,39.2,124,28,99.0,Ausentes,4,,Media
+410383,PROP,Mañana,130,Niña,Vómitos o diarrea,63.5,No,Sí,0,No administrado,Estable,38.6,79,17,98.0,Leves,3,,Baja
+410384,PROP,Tarde,9,Niña,Erupción cutánea,20.4,No,Sí,1,Sin fiebre referida,Estable,37.1,119,36,98.0,Ausentes,2,,Baja
+410385,PROP,Mañana,18,Niño,Dificultad respiratoria,29.4,No,Sí,0,Sin fiebre referida,Un lado alterado,37.4,122,44,97.0,Ausentes,1,,Alta
+410386,PROP,Noche,13,Niño,Dolor abdominal,66.3,No,Sí,0,Sin fiebre referida,Estable,36.7,122,31,98.0,Ausentes,4,HT-6044,Baja
+410387,PROP,Tarde,56,Niño,Erupción cutánea,2.7,No,Sí,1,Sin fiebre referida,Estable,36.8,95,19,99.0,Ausentes,2,,Baja
+410388,PROP,Mañana,91,Niño,Dificultad respiratoria,5.8,No,No,0,No administrado,Estable,38.6,82,25,99.0,Ausentes,1,,Media
+410389,PROP,Tarde,3,Niña,Traumatismo,8.0,No,Sí,0,Sin fiebre referida,Un lado alterado,36.4,154,54,98.0,Ausentes,9,,Alta
+410390,PROP,Tarde,5,Niño,Dolor abdominal,43.4,Sí,Sí,2,Sin fiebre referida,Dos o más lados alterados,,171,48,99.0,Ausentes,8,HT-3187,Alta
+410391,PROP,Tarde,73,Niño,Fiebre,17.1,No,Sí,0,Administrado,Estable,38.8,94,24,98.0,Ausentes,1,,Baja
+410392,PROP,Mañana,26,Niño,Fiebre,13.4,No,Sí,0,Administrado,Estable,39.0,127,28,97.0,Ausentes,1,,Baja
+410393,PROP,Tarde,31,Niño,Vómitos o diarrea,20.3,No,Sí,0,Administrado,Estable,39.0,116,30,98.0,Moderados-graves,3,,Media
+410394,PROP,Tarde,116,Niño,Traumatismo,4.0,No,Sí,0,Sin fiebre referida,Estable,37.2,73,18,99.0,Ausentes,7,,Baja
+410395,PROP,Tarde,2,Niña,Fiebre,25.5,No,Sí,0,Administrado,Estable,39.7,182,46,,Ausentes,0,HT-1466,Alta
+410396,PROP,Tarde,14,Niño,Erupción cutánea,10.2,No,Sí,0,Sin fiebre referida,Un lado alterado,37.0,141,35,98.0,Ausentes,2,,Baja
+410397,PROP,Noche,27,Niño,Vómitos o diarrea,4.3,No,No,0,Sin fiebre referida,Estable,36.7,98,27,98.0,,0,HT-2129,Baja
+410398,PROP,Tarde,34,Niño,Erupción cutánea,15.2,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.2,123,27,98.0,Ausentes,0,,Media
+410399,PROP,Tarde,14,Niña,Fiebre,10.9,No,Sí,0,Administrado,Estable,39.1,157,35,98.0,Ausentes,3,,Baja
+410400,DAP,Mañana,59,Niño,Dolor abdominal,48.5,No,Sí,1,Sin fiebre referida,Dos o más lados alterados,36.2,114,26,98.0,Leves,6,,Alta
+410401,PROP,Tarde,55,Niño,Traumatismo,1.7,No,Sí,1,Sin fiebre referida,Estable,36.5,89,17,98.0,Ausentes,5,,Baja
+410402,PROP,Tarde,74,Niño,Vómitos o diarrea,18.0,No,Sí,0,Administrado,Estable,38.9,101,19,98.0,Moderados-graves,0,,Media
+410403,PROP,,42,Niña,Dificultad respiratoria,33.8,No,Sí,0,No administrado,Un lado alterado,39.0,97,38,,Leves,0,,Alta
+410404,PROP,Tarde,63,Niño,Vómitos o diarrea,3.4,No,No,0,Sin fiebre referida,Estable,36.6,106,27,99.0,,3,HT-3209,Baja
+410405,PROP,Noche,37,Niña,Traumatismo,2.9,No,Sí,0,Sin fiebre referida,Un lado alterado,37.7,113,26,99.0,Ausentes,5,HT-2607,Alta
+410406,PROP,Tarde,111,Niño,Dolor abdominal,18.4,No,Sí,0,Sin fiebre referida,Estable,37.1,65,20,99.0,Ausentes,4,,Baja
+410407,PROP,Tarde,19,Niño,Fiebre,8.6,No,No,1,Administrado,Estable,38.4,114,33,99.0,Ausentes,4,,Baja
+410408,PROP,Tarde,10,Niño,Fiebre,4.9,Sí,Sí,0,No administrado,Estable,39.2,151,42,97.0,Ausentes,3,HT-3874,Baja
+410409,DAP,Mañana,73,Niña,Erupción cutánea,17.9,Sí,Sí,1,Sin fiebre referida,Estable,36.6,75,18,99.0,Ausentes,0,,Baja
+410410,DAP,Noche,50,Niña,Dificultad respiratoria,6.4,No,Sí,1,Sin fiebre referida,Un lado alterado,,122,35,95.0,Moderados-graves,1,,Alta
+410411,PROP,Noche,84,Niña,Dificultad respiratoria,6.5,No,No,0,Sin fiebre referida,Un lado alterado,37.5,96,32,93.0,Leves,0,,Alta
+410412,PROP,Mañana,37,Niño,Fiebre,22.0,No,Sí,0,No administrado,Estable,38.8,117,23,99.0,Ausentes,3,,Baja
+410413,PROP,Noche,4,Niño,Traumatismo,2.5,No,Sí,0,Sin fiebre referida,Estable,36.8,150,38,97.0,Ausentes,5,,Baja
+410414,PROP,Tarde,31,Niño,Fiebre,7.0,No,Sí,1,Administrado,Estable,39.8,138,29,98.0,Ausentes,1,,Media
+410415,DAP,Noche,26,Niño,Erupción cutánea,41.8,No,Sí,0,Sin fiebre referida,Estable,37.1,113,27,97.0,Ausentes,2,,Baja
+410416,PROP,Tarde,15,Niño,Vómitos o diarrea,13.2,No,Sí,0,Administrado,Estable,37.9,109,34,99.0,,1,,Baja
+410417,PROP,Tarde,86,Niño,Vómitos o diarrea,26.5,No,No,1,Sin fiebre referida,Un lado alterado,37.1,99,21,97.0,Ausentes,4,,Media
+410418,DAP,Mañana,33,Niña,Fiebre,7.9,No,Sí,0,Administrado,Estable,39.9,114,24,98.0,Ausentes,1,,Media
+410419,PROP,Tarde,2,Niño,Fiebre,18.5,No,No,1,No administrado,Estable,38.6,131,44,98.0,Ausentes,3,,Media
+410420,SEM,Tarde,87,Niño,Traumatismo,3.6,No,Sí,0,Sin fiebre referida,Estable,37.2,81,15,98.0,Ausentes,5,,Media
+410421,PROP,Noche,21,Niño,Fiebre,22.3,No,Sí,0,Administrado,Estable,38.4,119,33,99.0,Ausentes,5,,Baja
+410422,PROP,Tarde,12,Niña,Dificultad respiratoria,7.6,No,Sí,0,Administrado,Un lado alterado,38.7,135,52,96.0,Ausentes,4,,Alta
+410423,PROP,Tarde,11,Niña,Fiebre,,No,No,0,No administrado,Estable,38.6,110,37,98.0,Ausentes,0,,Baja
+410424,PROP,Tarde,9,Niña,Dificultad respiratoria,61.9,No,Sí,1,Sin fiebre referida,Estable,36.5,120,51,97.0,Ausentes,3,,Media
+410425,DAP,Tarde,28,Niño,Fiebre,20.4,No,Sí,0,No administrado,Estable,39.2,112,30,98.0,Leves,0,,Baja
+410426,PROP,Noche,69,Niña,Dificultad respiratoria,20.6,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.4,93,26,,Leves,0,,Alta
+410427,PROP,Tarde,28,Niña,Vómitos o diarrea,13.8,No,Sí,0,Sin fiebre referida,Estable,,113,30,97.0,Moderados-graves,3,,Media
+410428,PROP,Tarde,2,Niño,Dificultad respiratoria,10.1,No,Sí,0,Sin fiebre referida,Estable,36.7,126,56,98.0,Ausentes,1,,Baja
+410429,PROP,Mañana,41,Niña,Traumatismo,0.5,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,115,26,98.0,Ausentes,7,,Alta
+410430,PROP,Noche,97,Niña,Dificultad respiratoria,19.9,No,Sí,1,Sin fiebre referida,Un lado alterado,36.8,85,25,,Ausentes,4,,Alta
+410431,PROP,Tarde,77,Niña,Dificultad respiratoria,5.4,No,Sí,0,Sin fiebre referida,Estable,37.3,96,25,99.0,Ausentes,0,,Baja
+410432,PROP,Noche,39,Niño,Vómitos o diarrea,25.5,No,Sí,0,Administrado,Estable,38.2,123,21,99.0,Leves,0,,Baja
+410433,PROP,Noche,124,Niña,Vómitos o diarrea,165.7,No,Sí,0,Sin fiebre referida,Estable,36.7,90,18,97.0,Moderados-graves,2,,Media
+410434,PROP,Mañana,45,Niño,Vómitos o diarrea,12.2,No,Sí,0,Sin fiebre referida,Estable,37.2,106,27,98.0,Ausentes,3,,Baja
+410435,PROP,Tarde,33,Niña,Fiebre,9.4,No,Sí,0,No administrado,Estable,38.7,89,25,99.0,Ausentes,0,,Baja
+410436,PROP,Tarde,133,Niña,Dificultad respiratoria,2.9,No,No,0,Sin fiebre referida,Un lado alterado,36.6,96,25,99.0,Moderados-graves,6,,Alta
+410437,PROP,Tarde,167,Niño,Traumatismo,1.4,No,Sí,0,Sin fiebre referida,Estable,37.6,72,19,99.0,Ausentes,7,,Media
+410438,PROP,Tarde,0,Niño,Fiebre,13.6,No,Sí,0,Administrado,Estable,38.0,164,53,97.0,Leves,4,,Alta
+410439,SEM,Noche,45,Niño,Vómitos o diarrea,28.2,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.7,138,27,99.0,Moderados-graves,2,,Alta
+410440,PROP,Noche,42,Niño,Dificultad respiratoria,1.9,No,Sí,0,Sin fiebre referida,Estable,36.4,88,29,99.0,Ausentes,3,,Baja
+410441,PROP,Tarde,19,Niño,Fiebre,24.6,No,No,0,Administrado,Estable,38.9,154,30,99.0,,4,,Media
+410442,PROP,Noche,56,Niño,Dificultad respiratoria,14.4,No,Sí,1,Sin fiebre referida,Estable,36.9,82,21,99.0,Ausentes,2,,Baja
+410443,DAP,Tarde,39,Niño,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Un lado alterado,36.5,115,36,99.0,Ausentes,3,,Alta
+410444,PROP,Tarde,14,Niña,Dificultad respiratoria,20.2,No,Sí,0,Administrado,Dos o más lados alterados,38.7,145,54,99.0,Leves,1,,Alta
+410445,PROP,Mañana,20,Niño,Dificultad respiratoria,10.9,No,Sí,0,Sin fiebre referida,Estable,36.5,112,43,98.0,Ausentes,4,,Media
+410446,DAP,Tarde,10,Niña,Dificultad respiratoria,13.2,No,Sí,1,Administrado,Un lado alterado,38.4,154,49,99.0,Ausentes,2,,Alta
+410447,PROP,Mañana,65,Niña,Vómitos o diarrea,10.2,No,Sí,0,Administrado,Estable,38.0,87,18,98.0,Leves,3,,Baja
+410448,PROP,Noche,50,Niño,Dolor abdominal,49.9,No,Sí,0,Sin fiebre referida,Estable,36.7,84,26,99.0,Ausentes,4,,Baja
+410449,DAP,Mañana,76,Niña,Vómitos o diarrea,,No,Sí,0,Sin fiebre referida,Estable,36.4,111,19,97.0,Moderados-graves,4,,Media
+410450,PROP,Tarde,47,Niña,Dificultad respiratoria,28.4,No,Sí,1,Administrado,Estable,39.1,112,30,98.0,Ausentes,2,,Media
+410451,PROP,Mañana,24,Niño,Fiebre,5.1,No,No,0,No administrado,Un lado alterado,39.2,134,32,97.0,Ausentes,3,,Media
+410452,PROP,Tarde,39,Niña,Vómitos o diarrea,12.8,No,Sí,0,No administrado,Estable,38.5,123,26,98.0,Moderados-graves,0,,Media
+410453,SEM,Tarde,167,Niña,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Un lado alterado,36.5,104,27,94.0,Leves,6,,Alta
+410454,PROP,Tarde,17,Niña,Fiebre,13.2,No,Sí,0,Administrado,Estable,37.7,113,28,98.0,Leves,0,,Baja
+410455,DAP,Mañana,49,Niño,Traumatismo,10.9,No,Sí,0,Sin fiebre referida,Estable,36.0,89,11,99.0,Ausentes,5,,Baja
+410456,PROP,Mañana,93,Niña,Fiebre,13.9,No,Sí,0,Administrado,Un lado alterado,38.6,106,20,97.0,Ausentes,2,,Media
+410457,PROP,Mañana,15,Niño,Vómitos o diarrea,41.6,No,Sí,0,Administrado,Estable,39.9,135,38,96.0,Leves,6,,Media
+410458,PROP,Tarde,46,Niño,Fiebre,53.9,No,Sí,0,Administrado,Estable,38.7,100,24,97.0,Ausentes,6,,Baja
+410459,PROP,Mañana,52,Niño,Dificultad respiratoria,17.7,No,Sí,0,No administrado,Estable,39.2,109,25,98.0,Ausentes,2,,Baja
+410460,PROP,Mañana,8,Niño,Erupción cutánea,8.4,Sí,Sí,1,Sin fiebre referida,Dos o más lados alterados,36.5,148,40,97.0,Ausentes,2,,Alta
+410461,PROP,Mañana,10,Niña,Vómitos o diarrea,11.7,No,Sí,0,Sin fiebre referida,Estable,37.1,135,38,97.0,Moderados-graves,1,,Media
+410462,PROP,Noche,39,Niña,Traumatismo,7.9,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,,111,31,99.0,Ausentes,5,,Alta
+410463,PROP,Tarde,72,Niño,Dificultad respiratoria,11.4,No,Sí,0,Sin fiebre referida,Estable,37.5,108,23,96.0,,0,,Baja
+410464,PROP,Tarde,28,Niño,Traumatismo,,No,Sí,0,Sin fiebre referida,Un lado alterado,,148,33,96.0,Ausentes,10,,Alta
+410465,PROP,Mañana,24,Niña,Traumatismo,1.0,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,133,29,,Ausentes,5,,Media
+410466,PROP,Mañana,2,Niña,Dificultad respiratoria,,No,Sí,1,Administrado,Estable,38.3,163,66,96.0,Leves,3,,Alta
+410467,PROP,,23,Niño,Dificultad respiratoria,101.7,No,Sí,0,Sin fiebre referida,Estable,36.8,105,41,95.0,Leves,2,,Media
+410468,PROP,Noche,43,Niña,Fiebre,7.1,Sí,No,0,Administrado,Estable,38.1,92,23,98.0,Ausentes,1,,Baja
+410469,DAP,Noche,28,Niño,Erupción cutánea,13.6,No,Sí,0,Sin fiebre referida,Estable,37.5,100,29,97.0,Ausentes,1,,Baja
+410470,SEM,Mañana,167,Niño,Fiebre,24.2,No,No,0,Administrado,Dos o más lados alterados,39.3,108,25,99.0,Ausentes,1,,Alta
+410471,PROP,Noche,30,Niño,Dificultad respiratoria,26.6,No,Sí,0,Sin fiebre referida,Estable,36.8,96,26,99.0,Ausentes,2,,Baja
+410472,PROP,Mañana,36,Niño,Vómitos o diarrea,40.1,No,Sí,0,Administrado,Un lado alterado,39.9,135,24,98.0,Ausentes,3,,Media
+410473,DAP,Tarde,21,Niña,Fiebre,23.4,No,Sí,0,Administrado,Estable,39.4,133,30,99.0,Ausentes,4,,Baja
+410474,PROP,Mañana,7,Niña,Fiebre,7.2,No,Sí,0,Administrado,Estable,37.4,136,37,97.0,Ausentes,2,,Baja
+410475,PROP,Mañana,18,Niño,Fiebre,79.1,No,Sí,0,Administrado,Estable,38.7,106,29,,Ausentes,3,,Baja
+410476,PROP,Mañana,29,Niño,Erupción cutánea,7.2,No,Sí,0,Sin fiebre referida,Estable,,95,30,98.0,Ausentes,0,,Baja
+410477,PROP,Noche,129,Niño,Dolor abdominal,22.0,No,Sí,0,Sin fiebre referida,Estable,37.0,87,16,99.0,Ausentes,6,,Baja
+410478,PROP,Tarde,8,Niño,Fiebre,21.5,No,Sí,0,No administrado,Un lado alterado,39.0,137,41,98.0,Leves,2,HT-8514,Media
+410479,PROP,,77,Niña,Traumatismo,1.4,No,Sí,0,Sin fiebre referida,Estable,37.1,75,13,98.0,Ausentes,5,,Baja
+410480,PROP,Tarde,6,Niña,Fiebre,39.5,No,Sí,0,No administrado,Un lado alterado,39.2,147,43,95.0,,0,,Media
+410481,SEM,Mañana,83,Niño,Traumatismo,1.1,No,Sí,1,Sin fiebre referida,Estable,36.8,83,15,98.0,Ausentes,5,,Media
+410482,PROP,Noche,29,Niño,Vómitos o diarrea,27.7,No,Sí,0,Administrado,Estable,38.6,111,29,98.0,Ausentes,2,,Baja
+410483,PROP,Tarde,53,Niña,Dolor abdominal,21.6,No,No,1,Sin fiebre referida,Estable,37.1,90,16,98.0,Leves,4,,Media
+410484,PROP,Noche,92,Niña,Vómitos o diarrea,9.4,No,Sí,0,Administrado,Estable,37.4,75,17,99.0,Leves,1,,Baja
+410485,PROP,Tarde,12,Niño,Fiebre,21.5,No,Sí,0,Administrado,Estable,37.5,118,34,96.0,,2,,Baja
+410486,PROP,Noche,12,Niño,Dificultad respiratoria,3.2,Sí,Sí,1,Sin fiebre referida,Un lado alterado,36.9,135,53,98.0,Ausentes,3,,Alta
+410487,PROP,Mañana,39,Niño,Fiebre,11.0,No,Sí,0,Administrado,Estable,38.1,109,24,98.0,Ausentes,1,HT-0895,Baja
+410488,PROP,Mañana,4,Niña,Dificultad respiratoria,18.4,No,Sí,0,Sin fiebre referida,Estable,37.6,136,60,99.0,Leves,2,,Media
+410489,PROP,Mañana,4,Niño,Fiebre,23.5,No,Sí,1,No administrado,Estable,39.6,152,48,98.0,Leves,0,,Media
+410490,DAP,Tarde,90,Niña,Traumatismo,1.7,No,Sí,0,Sin fiebre referida,Estable,37.0,87,19,98.0,Ausentes,9,,Media
+410491,PROP,Tarde,11,Niña,Dificultad respiratoria,17.5,No,Sí,0,Sin fiebre referida,Estable,36.7,119,46,99.0,Ausentes,3,,Baja
+410492,PROP,Mañana,8,Niña,Erupción cutánea,8.6,No,Sí,0,Sin fiebre referida,Estable,36.8,119,37,97.0,Ausentes,1,,Baja
+410493,PROP,Mañana,101,Niña,Vómitos o diarrea,23.6,No,Sí,0,No administrado,Estable,38.3,79,18,99.0,Ausentes,5,,Baja
+410494,PROP,Tarde,25,Niño,Fiebre,22.0,No,Sí,0,Administrado,Estable,38.5,120,30,98.0,Ausentes,0,,Baja
+410495,PROP,Tarde,14,Niño,Traumatismo,11.8,Sí,Sí,0,Sin fiebre referida,Estable,36.7,109,35,97.0,,2,,Media
+410496,PROP,Tarde,25,Niño,Dificultad respiratoria,163.3,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.4,130,41,96.0,Ausentes,4,,Alta
+410497,PROP,Tarde,39,Niña,Traumatismo,1.9,No,Sí,0,Sin fiebre referida,Estable,37.3,102,23,98.0,Ausentes,1,,Baja
+410498,DAP,Mañana,45,Niña,Vómitos o diarrea,16.6,No,No,2,Administrado,Estable,36.7,83,23,97.0,Ausentes,1,,Baja
+410499,PROP,Noche,13,Niño,Fiebre,,No,Sí,0,No administrado,Estable,39.0,144,45,99.0,Ausentes,3,,Baja
+410500,PROP,Tarde,16,Niño,Erupción cutánea,,No,Sí,0,Sin fiebre referida,Estable,36.0,104,26,99.0,Ausentes,0,,Baja
+410501,PROP,Mañana,35,Niña,Vómitos o diarrea,8.5,No,Sí,1,Sin fiebre referida,Estable,,105,29,98.0,Moderados-graves,2,,Media
+410502,PROP,Tarde,9,Niño,Fiebre,10.9,No,Sí,0,No administrado,Estable,38.7,137,37,96.0,Ausentes,4,,Baja
+410503,DAP,Noche,37,Niña,Vómitos o diarrea,27.1,No,Sí,0,Sin fiebre referida,Estable,37.0,105,22,99.0,Moderados-graves,4,,Media
+410504,PROP,Noche,27,Niña,Vómitos o diarrea,,No,Sí,0,Sin fiebre referida,Estable,,104,28,99.0,,0,,Baja
+410505,PROP,Noche,31,Niña,Erupción cutánea,7.2,No,Sí,0,Sin fiebre referida,Estable,36.2,98,30,98.0,Ausentes,0,,Baja
+410506,DAP,Noche,7,Niño,Dificultad respiratoria,36.0,No,Sí,0,No administrado,Un lado alterado,38.3,169,61,95.0,Moderados-graves,3,,Alta
+410507,PROP,Noche,29,Niño,Vómitos o diarrea,25.3,No,Sí,1,Sin fiebre referida,Estable,,106,30,98.0,,3,,Media
+410508,PROP,,14,Niño,Fiebre,10.2,No,Sí,0,Administrado,Estable,39.2,133,41,98.0,,0,,Baja
+410509,PROP,Tarde,8,Niño,Erupción cutánea,24.6,No,Sí,1,Sin fiebre referida,Estable,37.2,113,31,98.0,Ausentes,0,,Baja
+410510,PROP,Tarde,21,Niño,Fiebre,61.8,Sí,Sí,0,Administrado,Estable,40.0,103,28,99.0,Ausentes,3,,Media
+410511,PROP,Mañana,75,Niña,Dificultad respiratoria,58.5,No,Sí,0,Administrado,Estable,39.1,105,30,99.0,Ausentes,4,,Media
+410512,PROP,Mañana,9,Niño,Dificultad respiratoria,8.7,No,Sí,0,Sin fiebre referida,Un lado alterado,37.0,162,59,,Ausentes,5,,Alta
+410513,PROP,Tarde,115,Niña,Traumatismo,2.9,No,Sí,0,Sin fiebre referida,Estable,37.2,96,17,98.0,Ausentes,5,,Baja
+410514,PROP,Noche,84,Niña,Fiebre,17.0,No,Sí,0,Administrado,Estable,39.2,87,18,97.0,Ausentes,2,,Baja
+410515,PROP,Noche,11,Niño,Vómitos o diarrea,24.7,No,Sí,0,Administrado,Un lado alterado,38.0,155,39,99.0,Ausentes,2,,Media
+410516,PROP,Noche,65,Niño,Traumatismo,2.8,No,Sí,0,Sin fiebre referida,Estable,37.4,81,18,99.0,Ausentes,4,HT-1427,Baja
+410517,PROP,Noche,120,Niña,Erupción cutánea,4.0,No,No,0,Sin fiebre referida,Un lado alterado,36.6,88,18,95.0,Ausentes,1,,Media
+410518,PROP,Mañana,21,Niño,Dolor abdominal,7.2,No,Sí,0,Sin fiebre referida,Un lado alterado,36.4,135,26,,Moderados-graves,6,,Alta
+410519,PROP,Mañana,20,Niña,Traumatismo,10.7,No,Sí,0,Sin fiebre referida,Estable,37.4,94,28,99.0,Ausentes,3,,Baja
+410520,PROP,,44,Niño,Vómitos o diarrea,8.0,No,No,0,Sin fiebre referida,Un lado alterado,36.6,107,32,98.0,Moderados-graves,5,,Alta
+410521,PROP,Tarde,41,Niño,Dolor abdominal,,Sí,Sí,0,Sin fiebre referida,Estable,37.0,88,22,98.0,Moderados-graves,5,,Alta
+410522,PROP,Tarde,22,Niño,Vómitos o diarrea,41.2,No,Sí,0,Sin fiebre referida,Estable,36.5,104,25,98.0,Leves,0,,Baja
+410523,PROP,Noche,43,Niño,Traumatismo,2.5,No,Sí,0,Sin fiebre referida,Un lado alterado,36.3,103,25,97.0,Ausentes,8,,Alta
+410524,PROP,Noche,32,Niño,Vómitos o diarrea,7.2,No,Sí,0,Sin fiebre referida,Estable,37.1,105,25,98.0,Ausentes,4,,Baja
+410525,PROP,Tarde,57,Niña,Traumatismo,44.7,No,Sí,1,Sin fiebre referida,Estable,37.0,91,22,99.0,Ausentes,6,,Media
+410526,PROP,Noche,17,Niño,Fiebre,4.8,Sí,Sí,0,No administrado,Estable,38.8,122,25,99.0,Ausentes,1,,Baja
+410527,PROP,Tarde,13,Niño,Dificultad respiratoria,11.0,No,No,0,Sin fiebre referida,Estable,37.3,125,46,99.0,Leves,4,,Media
+410528,PROP,Noche,57,Niño,Dolor abdominal,,Sí,Sí,2,Sin fiebre referida,Estable,36.7,79,25,99.0,Moderados-graves,5,,Alta
+410529,PROP,Tarde,4,Niña,Dificultad respiratoria,10.2,No,Sí,0,Sin fiebre referida,Estable,36.8,118,58,98.0,Ausentes,8,,Alta
+410530,PROP,Tarde,25,Niño,Traumatismo,3.1,No,Sí,0,Sin fiebre referida,Estable,37.1,109,33,98.0,Ausentes,3,,Baja
+410531,DAP,Tarde,14,Niño,Fiebre,8.2,No,Sí,0,No administrado,Un lado alterado,38.9,131,39,99.0,Ausentes,2,,Media
+410532,PROP,Noche,72,Niña,Vómitos o diarrea,,No,Sí,0,No administrado,Estable,39.2,98,20,97.0,,0,,Baja
+410533,PROP,Mañana,118,Niño,Vómitos o diarrea,44.9,No,Sí,1,Administrado,Estable,39.3,93,13,,Ausentes,2,HT-8974,Baja
+410534,PROP,Tarde,167,Niño,Traumatismo,3.8,No,Sí,0,Sin fiebre referida,Estable,37.4,93,18,99.0,Ausentes,3,,Baja
+410535,PROP,Tarde,23,Niño,Fiebre,52.0,No,Sí,0,Administrado,Estable,39.3,113,28,98.0,Ausentes,2,,Baja
+410536,PROP,Noche,35,Niña,Erupción cutánea,21.2,No,Sí,0,Sin fiebre referida,Estable,36.5,104,18,99.0,Ausentes,0,,Baja
+410537,DAP,Mañana,61,Niño,Dificultad respiratoria,50.0,No,Sí,0,No administrado,Estable,39.5,94,27,99.0,Ausentes,3,,Media
+410538,PROP,Noche,54,Niño,Fiebre,54.2,No,Sí,0,No administrado,Estable,36.8,86,21,99.0,Ausentes,0,,Baja
+410539,DAP,Mañana,52,Niño,Erupción cutánea,,No,Sí,0,Sin fiebre referida,Estable,37.4,104,18,98.0,Ausentes,0,,Baja
+410540,PROP,Tarde,36,Niño,Fiebre,29.2,No,Sí,0,Administrado,Estable,39.2,106,23,98.0,Ausentes,7,,Media
+410541,PROP,Noche,9,Niña,Erupción cutánea,30.9,No,Sí,0,Sin fiebre referida,Estable,36.9,118,40,99.0,Ausentes,1,,Baja
+410542,PROP,Tarde,35,Niña,Fiebre,15.9,No,Sí,0,Administrado,Un lado alterado,,148,22,97.0,,1,,Alta
+410543,PROP,Tarde,47,Niña,Fiebre,22.0,No,Sí,0,No administrado,Estable,39.4,111,22,98.0,Ausentes,1,,Baja
+410544,PROP,Tarde,80,Niño,Dolor abdominal,5.4,No,Sí,0,Sin fiebre referida,Estable,36.4,74,12,99.0,Ausentes,4,,Baja
+410545,PROP,Tarde,33,Niña,Fiebre,12.1,No,Sí,1,Administrado,Estable,38.8,116,31,99.0,Ausentes,4,,Baja
+410546,PROP,Noche,87,Niño,Vómitos o diarrea,13.0,No,Sí,0,Sin fiebre referida,Estable,36.2,88,18,99.0,Ausentes,3,,Baja
+410547,PROP,Tarde,89,Niña,Traumatismo,2.3,Sí,Sí,1,Sin fiebre referida,Estable,36.4,84,20,99.0,Ausentes,7,HT-8105,Media
+410548,PROP,Tarde,44,Niño,Vómitos o diarrea,9.7,Sí,Sí,0,Sin fiebre referida,Estable,37.1,99,21,98.0,Ausentes,3,,Baja
+410549,PROP,Mañana,11,Niño,Erupción cutánea,2.4,No,Sí,0,Sin fiebre referida,Estable,36.8,118,39,98.0,Ausentes,2,,Baja
+410550,PROP,Noche,38,Niña,Dificultad respiratoria,3.5,No,Sí,0,No administrado,Estable,,120,34,98.0,Ausentes,1,,Media
+410551,PROP,Tarde,27,Niño,Dolor abdominal,41.0,No,No,0,Sin fiebre referida,Estable,36.6,106,30,99.0,Ausentes,3,,Baja
+410552,SEM,Noche,28,Niña,Vómitos o diarrea,12.2,Sí,Sí,0,No administrado,Estable,38.8,145,27,99.0,Moderados-graves,4,,Alta
+410553,DAP,Mañana,26,Niña,Fiebre,19.7,No,Sí,0,Administrado,Estable,39.9,127,31,99.0,Ausentes,3,,Baja
+410554,PROP,Mañana,10,Niño,Traumatismo,0.7,No,Sí,0,Sin fiebre referida,Estable,36.5,139,35,,Ausentes,5,,Media
+410555,PROP,Tarde,10,Niño,Vómitos o diarrea,27.6,No,Sí,0,Sin fiebre referida,Estable,36.1,138,38,98.0,,1,,Baja
+410556,PROP,Mañana,16,Niña,Dificultad respiratoria,27.3,No,Sí,0,Sin fiebre referida,Estable,36.7,132,49,93.0,Ausentes,0,,Alta
+410557,PROP,Noche,17,Niño,Dificultad respiratoria,12.3,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,124,40,98.0,Ausentes,0,,Media
+410558,SEM,Tarde,37,Niña,Traumatismo,14.1,No,Sí,1,Sin fiebre referida,Un lado alterado,37.0,125,29,99.0,Ausentes,10,,Alta
+410559,PROP,Tarde,39,Niña,Traumatismo,4.1,No,No,0,Sin fiebre referida,Estable,36.4,75,24,99.0,Ausentes,4,HT-8944,Baja
+410560,PROP,Mañana,88,Niña,Dificultad respiratoria,14.0,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.0,100,29,99.0,Ausentes,5,,Alta
+410561,PROP,Noche,34,Niño,Vómitos o diarrea,5.7,No,Sí,0,Sin fiebre referida,Estable,37.1,121,28,97.0,Moderados-graves,5,,Media
+410562,PROP,Mañana,18,Niña,Fiebre,11.0,No,Sí,0,No administrado,Estable,39.2,117,27,99.0,Leves,0,,Baja
+410563,PROP,Tarde,14,Niño,Fiebre,12.7,No,Sí,0,Administrado,Un lado alterado,38.3,153,39,98.0,Leves,2,,Media
+410564,PROP,Mañana,43,Niño,Fiebre,17.5,No,Sí,0,Administrado,Estable,38.5,118,24,98.0,Ausentes,4,HT-7238,Baja
+410565,PROP,Mañana,23,Niño,Fiebre,20.4,No,Sí,0,No administrado,Estable,38.8,138,33,99.0,,5,HT-0494,Baja
+410566,PROP,Tarde,58,Niño,Fiebre,5.3,No,Sí,0,No administrado,Estable,39.5,114,22,96.0,Ausentes,3,,Baja
+410567,DAP,Tarde,23,Niño,Fiebre,52.2,No,Sí,1,Administrado,Estable,37.7,104,24,99.0,Ausentes,3,,Baja
+410568,PROP,Noche,55,Niño,Dificultad respiratoria,62.1,No,No,0,Sin fiebre referida,Un lado alterado,36.8,90,24,99.0,Ausentes,1,HT-8957,Baja
+410569,DAP,Mañana,23,Niña,Dificultad respiratoria,23.5,No,Sí,0,Sin fiebre referida,Estable,36.9,108,39,99.0,Ausentes,1,,Media
+410570,PROP,Noche,6,Niña,Erupción cutánea,,No,Sí,1,Sin fiebre referida,Estable,36.6,131,39,98.0,Ausentes,1,,Baja
+410571,PROP,Noche,42,Niña,Vómitos o diarrea,13.2,No,Sí,0,Sin fiebre referida,Estable,37.1,90,24,,Ausentes,5,,Baja
+410572,PROP,Noche,56,Niño,Traumatismo,19.2,No,Sí,1,Sin fiebre referida,Estable,37.4,101,23,98.0,Ausentes,4,,Baja
+410573,PROP,Noche,23,Niño,Fiebre,10.8,No,Sí,0,Administrado,Estable,40.9,125,32,99.0,,5,,Media
+410574,SEM,,9,Niña,Vómitos o diarrea,10.1,No,Sí,0,Administrado,Estable,37.9,122,40,98.0,Ausentes,0,,Baja
+410575,PROP,Mañana,83,Niña,Fiebre,9.2,No,Sí,0,No administrado,Un lado alterado,39.7,116,17,,Ausentes,3,,Alta
+410576,PROP,Tarde,117,Niña,Dolor abdominal,14.5,No,Sí,0,Sin fiebre referida,Estable,36.5,75,19,99.0,Ausentes,8,,Media
+410577,PROP,Mañana,107,Niña,Erupción cutánea,32.7,No,Sí,0,Sin fiebre referida,Estable,37.4,91,15,99.0,,2,,Baja
+410578,PROP,Mañana,76,Niña,Fiebre,72.3,No,Sí,0,No administrado,Estable,39.0,85,20,95.0,Ausentes,3,,Baja
+410579,PROP,Tarde,32,Niño,Traumatismo,7.1,No,Sí,0,Sin fiebre referida,Estable,37.6,115,27,98.0,Ausentes,3,,Baja
+410580,DAP,Noche,65,Niño,Dolor abdominal,37.0,No,Sí,0,Sin fiebre referida,Estable,37.6,102,18,99.0,Ausentes,3,,Baja
+410581,PROP,Noche,48,Niño,Traumatismo,,No,Sí,0,Sin fiebre referida,Un lado alterado,37.1,100,26,94.0,Ausentes,4,,Alta
+410582,PROP,Noche,1,Niño,Dolor abdominal,4.3,No,No,0,Sin fiebre referida,Estable,37.3,141,46,98.0,Ausentes,5,,Baja
+410583,PROP,Tarde,30,Niña,Dificultad respiratoria,6.8,No,Sí,1,Sin fiebre referida,Un lado alterado,36.9,134,32,99.0,Ausentes,4,HT-6824,Alta
+410584,PROP,Tarde,79,Niño,Fiebre,39.8,Sí,Sí,0,Administrado,Dos o más lados alterados,39.5,113,24,99.0,Ausentes,3,,Alta
+410585,PROP,Tarde,75,Niña,Vómitos o diarrea,13.4,No,Sí,1,Sin fiebre referida,Dos o más lados alterados,36.7,103,19,96.0,Moderados-graves,2,,Alta
+410586,PROP,Mañana,90,Niña,Traumatismo,2.3,No,Sí,0,Sin fiebre referida,Estable,37.4,83,21,98.0,Ausentes,3,,Baja
+410587,PROP,Tarde,26,Niño,Fiebre,20.8,Sí,Sí,0,Administrado,Estable,38.6,106,25,97.0,Ausentes,0,,Baja
+410588,PROP,Noche,0,Niño,Dificultad respiratoria,3.1,No,Sí,0,Sin fiebre referida,Un lado alterado,37.0,181,75,96.0,Leves,5,,Alta
+410589,SEM,Noche,76,Niño,Traumatismo,1.0,No,Sí,1,Sin fiebre referida,Estable,37.0,76,23,96.0,Ausentes,5,,Media
+410590,PROP,Tarde,73,Niño,Dolor abdominal,8.2,No,Sí,0,Sin fiebre referida,Un lado alterado,36.0,107,20,96.0,Ausentes,6,,Media
+410591,PROP,Noche,77,Niña,Fiebre,17.6,No,Sí,0,Administrado,Estable,38.0,90,15,99.0,Ausentes,2,,Baja
+410592,PROP,Mañana,35,Niño,Vómitos o diarrea,22.0,No,Sí,1,Sin fiebre referida,Estable,37.0,86,17,98.0,Moderados-graves,2,,Media
+410593,PROP,Tarde,147,Niño,Vómitos o diarrea,94.7,No,No,0,No administrado,Estable,38.4,94,11,,Ausentes,1,,Baja
+410594,PROP,Noche,14,Niña,Fiebre,66.4,No,Sí,0,Administrado,Estable,39.7,128,37,99.0,Ausentes,3,,Baja
+410595,PROP,Mañana,18,Niña,Fiebre,2.3,No,Sí,1,Administrado,Estable,40.2,135,27,98.0,Ausentes,2,,Baja
+410596,PROP,,3,Niña,Dificultad respiratoria,51.7,No,Sí,0,No administrado,Estable,39.6,132,60,95.0,,3,,Media
+410597,DAP,Mañana,25,Niño,Dificultad respiratoria,9.1,No,Sí,0,Sin fiebre referida,Estable,36.2,101,33,99.0,Ausentes,0,,Baja
+410598,PROP,Tarde,15,Niño,Traumatismo,8.5,No,Sí,0,Sin fiebre referida,Estable,37.2,117,31,99.0,Ausentes,4,,Baja
+410599,PROP,Mañana,30,Niña,Fiebre,18.2,No,Sí,1,Administrado,Un lado alterado,,135,23,,Leves,4,HT-6172,Alta
+410600,DAP,Noche,20,Niña,Dificultad respiratoria,46.7,No,Sí,0,No administrado,Estable,39.0,119,43,98.0,Leves,1,,Media
+410601,PROP,Tarde,33,Niña,Fiebre,33.2,No,Sí,0,Administrado,Un lado alterado,,134,24,97.0,Leves,2,,Alta
+410602,PROP,Mañana,75,Niña,Dificultad respiratoria,15.4,No,Sí,0,No administrado,Estable,39.4,101,26,99.0,Ausentes,5,,Media
+410603,PROP,Tarde,20,Niña,Erupción cutánea,13.5,No,Sí,0,Sin fiebre referida,Estable,36.2,142,34,99.0,Ausentes,2,,Baja
+410604,PROP,Noche,4,Niño,Vómitos o diarrea,54.8,No,No,0,Sin fiebre referida,Estable,37.0,131,44,,Leves,1,,Baja
+410605,PROP,Tarde,20,Niña,Dificultad respiratoria,12.2,No,Sí,0,Sin fiebre referida,Estable,36.7,126,46,97.0,Ausentes,1,,Media
+410606,PROP,Mañana,28,Niña,Erupción cutánea,13.1,No,Sí,0,Sin fiebre referida,Estable,36.6,94,27,98.0,Ausentes,1,,Baja
+410607,PROP,Tarde,87,Niño,Dolor abdominal,,No,Sí,0,Sin fiebre referida,Estable,36.9,96,22,96.0,Moderados-graves,6,,Media
+410608,PROP,Tarde,5,Niño,Dificultad respiratoria,20.0,No,Sí,0,No administrado,Dos o más lados alterados,40.4,188,78,92.0,Moderados-graves,5,,Alta
+410609,SEM,Mañana,16,Niño,Dificultad respiratoria,110.0,Sí,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.8,135,52,96.0,Ausentes,0,HT-2592,Alta
+410610,PROP,Tarde,108,Niña,Fiebre,61.2,Sí,Sí,0,No administrado,Estable,38.5,109,19,99.0,,2,,Media
+410611,PROP,Tarde,7,Niña,Fiebre,22.4,No,No,0,No administrado,Estable,38.9,155,44,99.0,,5,,Baja
+410612,PROP,Noche,54,Niña,Fiebre,42.0,No,Sí,1,Administrado,Dos o más lados alterados,40.1,119,23,99.0,Leves,4,,Alta
+410613,PROP,Tarde,52,Niña,Traumatismo,3.0,No,Sí,0,Sin fiebre referida,Estable,36.8,92,21,,Ausentes,6,,Media
+410614,PROP,Noche,3,Niño,Fiebre,21.8,Sí,Sí,1,Administrado,Estable,38.6,148,40,99.0,Leves,1,,Media
+410615,PROP,Tarde,120,Niña,Traumatismo,,No,Sí,0,Sin fiebre referida,Estable,36.7,84,23,99.0,Ausentes,4,,Media
+410616,DAP,Noche,82,Niño,Fiebre,,No,Sí,0,Administrado,Estable,38.4,103,14,99.0,Leves,0,,Baja
+410617,PROP,Tarde,41,Niña,Dificultad respiratoria,23.9,No,Sí,0,Administrado,Un lado alterado,39.6,123,37,,Leves,0,,Alta
+410618,PROP,Tarde,33,Niña,Dificultad respiratoria,5.7,No,Sí,0,Sin fiebre referida,Un lado alterado,,105,34,95.0,Ausentes,2,,Alta
+410619,PROP,Mañana,15,Niña,Dificultad respiratoria,6.1,No,Sí,0,Sin fiebre referida,Un lado alterado,36.2,121,46,98.0,Ausentes,2,,Alta
+410620,PROP,Tarde,50,Niña,Dificultad respiratoria,30.0,No,Sí,0,Sin fiebre referida,Estable,37.8,100,25,95.0,Leves,3,,Media
+410621,SEM,Tarde,18,Niño,Vómitos o diarrea,5.7,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.6,146,38,99.0,Moderados-graves,6,,Alta
+410622,PROP,Noche,34,Niña,Vómitos o diarrea,62.0,No,Sí,0,Sin fiebre referida,Estable,36.2,113,22,99.0,Leves,5,,Media
+410623,PROP,Tarde,37,Niña,Traumatismo,,No,No,1,Sin fiebre referida,Estable,37.4,105,27,98.0,Ausentes,3,,Baja
+410624,PROP,Tarde,59,Niño,Dolor abdominal,19.8,No,Sí,0,Sin fiebre referida,Estable,37.3,106,24,97.0,Ausentes,10,,Media
+410625,PROP,Noche,58,Niña,Traumatismo,1.7,No,Sí,0,Sin fiebre referida,Estable,37.1,108,21,97.0,Leves,3,,Baja
+410626,PROP,Noche,8,Niña,Fiebre,14.3,No,Sí,0,No administrado,Estable,38.5,148,41,,Ausentes,6,,Baja
+410627,PROP,Mañana,18,Niña,Fiebre,22.9,No,No,0,Administrado,Estable,37.2,110,34,97.0,Ausentes,3,,Baja
+410628,PROP,Tarde,96,Niña,Traumatismo,2.0,No,Sí,0,Sin fiebre referida,Estable,,107,21,98.0,Ausentes,7,,Media
+410629,PROP,Mañana,48,Niña,Fiebre,240.0,No,No,0,Administrado,Estable,37.9,92,15,98.0,Ausentes,5,,Baja
+410630,PROP,Noche,5,Niña,Dolor abdominal,67.2,No,Sí,0,Sin fiebre referida,Estable,37.1,133,40,98.0,Ausentes,5,,Baja
+410631,PROP,Mañana,9,Niña,Erupción cutánea,4.9,No,Sí,0,Sin fiebre referida,Estable,37.7,107,31,97.0,Ausentes,0,,Baja
+410632,PROP,Tarde,95,Niña,Fiebre,76.6,No,Sí,0,Administrado,Estable,38.1,116,18,99.0,Ausentes,4,HT-4372,Baja
+410633,SEM,Tarde,23,Niña,Vómitos o diarrea,16.7,No,Sí,0,Sin fiebre referida,Un lado alterado,36.4,132,30,97.0,Moderados-graves,3,,Alta
+410634,PROP,Mañana,29,Niño,Fiebre,6.8,No,Sí,0,Administrado,Estable,39.0,120,31,98.0,Ausentes,2,,Baja
+410635,PROP,Tarde,74,Niña,Dolor abdominal,56.1,Sí,Sí,0,Sin fiebre referida,Un lado alterado,37.7,90,19,96.0,Leves,6,,Alta
+410636,DAP,Tarde,85,Niña,Dolor abdominal,28.4,No,Sí,0,Sin fiebre referida,Estable,36.9,85,17,98.0,Ausentes,6,,Baja
+410637,DAP,Noche,49,Niño,Erupción cutánea,17.9,No,Sí,0,Sin fiebre referida,Estable,37.1,94,23,98.0,Ausentes,4,,Baja
+410638,PROP,Tarde,43,Niño,Vómitos o diarrea,30.9,No,Sí,0,Sin fiebre referida,Estable,37.3,96,26,98.0,Ausentes,2,,Baja
+410639,PROP,Noche,21,Niño,Traumatismo,0.7,No,Sí,0,Sin fiebre referida,Estable,36.6,119,36,97.0,Ausentes,4,,Baja
+410640,PROP,,42,Niña,Fiebre,30.7,No,Sí,0,Administrado,Estable,39.7,108,26,98.0,Moderados-graves,3,HT-7399,Media
+410641,PROP,Mañana,13,Niña,Dificultad respiratoria,35.0,No,Sí,0,Sin fiebre referida,Estable,37.3,103,43,97.0,Leves,2,,Media
+410642,PROP,Noche,31,Niño,Vómitos o diarrea,13.6,No,Sí,0,Sin fiebre referida,Un lado alterado,36.8,122,28,99.0,Leves,2,,Media
+410643,DAP,Tarde,64,Niño,Erupción cutánea,5.6,No,Sí,0,Sin fiebre referida,Estable,37.1,85,23,99.0,,0,,Baja
+410644,PROP,Tarde,4,Niña,Vómitos o diarrea,7.4,No,Sí,0,Sin fiebre referida,Estable,37.0,127,46,99.0,Leves,0,,Baja
+410645,DAP,Mañana,15,Niño,Dificultad respiratoria,,No,Sí,0,Administrado,Estable,38.0,111,43,,Ausentes,3,,Baja
+410646,SEM,Mañana,56,Niño,Dificultad respiratoria,,No,Sí,0,Administrado,Dos o más lados alterados,37.6,90,24,,Moderados-graves,4,,Alta
+410647,PROP,Tarde,4,Niña,Erupción cutánea,13.2,No,Sí,1,Sin fiebre referida,Estable,36.9,121,39,99.0,Ausentes,2,,Baja
+410648,PROP,Tarde,2,Niño,Fiebre,22.9,No,Sí,0,No administrado,Estable,37.9,141,49,98.0,Ausentes,1,,Baja
+410649,PROP,Noche,114,Niña,Traumatismo,1.1,No,Sí,0,Sin fiebre referida,Estable,36.3,78,14,98.0,Ausentes,5,,Baja
+410650,PROP,,17,Niño,Fiebre,10.9,No,Sí,0,Administrado,Estable,38.5,128,35,99.0,Leves,1,,Baja
+410651,PROP,Tarde,16,Niño,Traumatismo,2.1,No,Sí,0,Sin fiebre referida,Estable,36.8,127,33,98.0,Ausentes,3,,Baja
+410652,PROP,Mañana,28,Niño,Dolor abdominal,46.0,No,Sí,0,Sin fiebre referida,Estable,,91,32,97.0,Ausentes,3,,Baja
+410653,DAP,Tarde,45,Niña,Dificultad respiratoria,101.4,No,Sí,1,Sin fiebre referida,Estable,,90,31,99.0,Ausentes,3,,Media
+410654,PROP,Noche,14,Niña,Fiebre,11.2,No,Sí,0,Administrado,Estable,39.0,153,37,98.0,Leves,2,,Media
+410655,PROP,Tarde,54,Niña,Vómitos o diarrea,,No,Sí,0,Administrado,Un lado alterado,39.4,119,23,98.0,,2,,Alta
+410656,PROP,Mañana,3,Niña,Fiebre,52.9,No,Sí,0,Administrado,Estable,37.3,139,45,97.0,Ausentes,2,,Baja
+410657,PROP,Tarde,27,Niño,Fiebre,19.0,No,Sí,0,Administrado,Dos o más lados alterados,38.4,138,27,98.0,Leves,5,,Alta
+410658,PROP,Noche,88,Niña,Fiebre,45.3,No,Sí,0,No administrado,Estable,38.0,85,23,96.0,Ausentes,1,,Baja
+410659,PROP,Tarde,3,Niña,Fiebre,27.0,No,Sí,0,Administrado,Estable,37.1,106,37,,Ausentes,0,,Baja
+410660,PROP,Mañana,25,Niña,Erupción cutánea,29.7,No,Sí,0,Sin fiebre referida,Estable,37.1,112,28,99.0,Ausentes,3,,Baja
+410661,DAP,Noche,120,Niño,Dolor abdominal,6.3,No,Sí,1,Sin fiebre referida,Estable,37.5,80,23,97.0,Ausentes,4,,Media
+410662,PROP,Mañana,32,Niña,Fiebre,3.0,No,Sí,0,No administrado,Estable,37.1,105,23,99.0,Ausentes,0,,Baja
+410663,PROP,Tarde,20,Niña,Fiebre,7.9,No,No,1,Administrado,Estable,39.0,122,29,98.0,Ausentes,0,,Baja
+410664,PROP,Mañana,21,Niña,Vómitos o diarrea,7.9,No,Sí,0,Administrado,Estable,38.5,126,27,98.0,Leves,3,,Baja
+410665,PROP,Tarde,21,Niña,Erupción cutánea,5.4,No,Sí,0,Sin fiebre referida,Estable,36.5,103,28,97.0,Ausentes,0,,Baja
+410666,PROP,Tarde,10,Niño,Erupción cutánea,34.2,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.7,143,35,97.0,Ausentes,1,,Media
+410667,PROP,Mañana,28,Niño,Dificultad respiratoria,61.7,No,Sí,0,Administrado,Estable,38.6,114,45,97.0,Ausentes,7,,Alta
+410668,PROP,Tarde,30,Niño,Fiebre,45.0,No,Sí,0,No administrado,Estable,38.5,95,24,98.0,Ausentes,6,,Baja
+410669,PROP,Mañana,66,Niña,Traumatismo,11.1,No,Sí,0,Sin fiebre referida,Estable,37.1,84,12,97.0,Ausentes,3,,Baja
+410670,PROP,,139,Niño,Fiebre,48.9,No,Sí,0,No administrado,Dos o más lados alterados,38.8,96,21,97.0,Ausentes,6,,Alta
+410671,PROP,Mañana,31,Niña,Fiebre,45.0,No,Sí,0,No administrado,Estable,,95,26,99.0,Leves,6,,Media
+410672,PROP,Tarde,21,Niña,Erupción cutánea,10.8,No,Sí,0,Sin fiebre referida,Estable,36.4,96,31,98.0,Ausentes,1,,Baja
+410673,PROP,Noche,29,Niño,Erupción cutánea,11.4,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.4,119,25,99.0,Ausentes,3,,Alta
+410674,PROP,Tarde,5,Niño,Fiebre,53.2,No,Sí,1,Administrado,Estable,38.6,153,39,98.0,Ausentes,3,,Baja
+410675,PROP,Tarde,27,Niño,Vómitos o diarrea,31.6,No,Sí,0,No administrado,Estable,37.9,111,31,98.0,Ausentes,3,,Baja
+410676,PROP,Tarde,67,Niña,Traumatismo,,No,Sí,0,Sin fiebre referida,Estable,37.3,88,16,99.0,Ausentes,8,,Media
+410677,PROP,Mañana,76,Niño,Dolor abdominal,72.4,No,Sí,0,Sin fiebre referida,Estable,36.9,94,16,98.0,Leves,6,HT-4582,Media
+410678,PROP,Mañana,101,Niña,Traumatismo,6.4,No,Sí,0,Sin fiebre referida,Estable,36.5,86,22,98.0,Ausentes,2,,Baja
+410679,DAP,Tarde,32,Niño,Dificultad respiratoria,58.3,No,Sí,0,Sin fiebre referida,Estable,36.9,103,34,99.0,Ausentes,3,,Media
+410680,PROP,Noche,81,Niña,Dificultad respiratoria,7.0,No,Sí,0,Sin fiebre referida,Estable,37.5,98,32,95.0,Ausentes,5,,Alta
+410681,PROP,Tarde,21,Niño,Vómitos o diarrea,31.0,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,137,36,98.0,Leves,1,,Media
+410682,PROP,Tarde,30,Niño,Erupción cutánea,9.4,No,Sí,1,Sin fiebre referida,Estable,36.9,105,24,98.0,Ausentes,0,,Baja
+410683,PROP,Tarde,13,Niña,Fiebre,13.0,No,No,0,Administrado,Estable,37.6,146,38,,Ausentes,4,,Baja
+410684,DAP,Mañana,40,Niño,Vómitos o diarrea,46.4,No,Sí,0,No administrado,Estable,38.8,106,20,98.0,Leves,1,,Baja
+410685,PROP,Tarde,2,Niña,Fiebre,26.3,No,Sí,0,No administrado,Estable,38.5,139,46,98.0,,0,HT-1943,Alta
+410686,PROP,Noche,63,Niña,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Estable,37.3,89,24,98.0,Ausentes,1,,Baja
+410687,PROP,Tarde,4,Niño,Fiebre,80.5,No,Sí,0,Administrado,Estable,39.5,186,41,96.0,Leves,3,,Media
+410688,PROP,Mañana,14,Niño,Dificultad respiratoria,3.9,No,Sí,0,Sin fiebre referida,Estable,37.1,139,51,98.0,Leves,0,,Media
+410689,PROP,Mañana,77,Niño,Traumatismo,2.2,No,Sí,0,Sin fiebre referida,Estable,,83,21,99.0,Ausentes,7,,Media
+410690,SEM,Mañana,39,Niña,Fiebre,26.3,Sí,Sí,0,No administrado,Un lado alterado,38.7,130,26,98.0,Ausentes,5,,Alta
+410691,PROP,Noche,37,Niño,Fiebre,70.0,No,Sí,1,No administrado,Estable,37.7,79,23,99.0,Ausentes,4,,Baja
+410692,PROP,Mañana,5,Niño,Dolor abdominal,,No,Sí,1,Sin fiebre referida,Un lado alterado,36.8,142,36,97.0,,7,,Alta
+410693,PROP,Mañana,32,Niño,Fiebre,4.7,No,Sí,0,No administrado,Estable,39.7,127,22,98.0,Ausentes,3,,Baja
+410694,PROP,Tarde,59,Niño,Fiebre,34.2,No,Sí,1,No administrado,Un lado alterado,39.4,117,25,96.0,Ausentes,4,,Alta
+410695,PROP,Tarde,23,Niña,Dificultad respiratoria,19.7,Sí,Sí,0,Sin fiebre referida,Estable,36.3,111,39,99.0,Ausentes,3,,Media
+410696,SEM,Noche,5,Niño,Dolor abdominal,29.0,No,Sí,0,Sin fiebre referida,Estable,37.1,134,46,98.0,Ausentes,5,,Media
+410697,PROP,Mañana,17,Niño,Vómitos o diarrea,17.1,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.3,143,34,98.0,Leves,2,,Alta
+410698,PROP,Tarde,72,Niño,Traumatismo,7.9,No,Sí,1,Sin fiebre referida,Estable,36.9,98,20,94.0,Ausentes,4,,Media
+410699,DAP,Mañana,42,Niña,Fiebre,6.8,No,Sí,0,No administrado,Un lado alterado,39.1,117,24,98.0,Leves,1,,Media
+410700,PROP,Tarde,21,Niña,Dificultad respiratoria,35.4,No,Sí,1,Sin fiebre referida,Estable,37.0,111,40,98.0,Ausentes,0,,Media
+410701,PROP,Tarde,17,Niño,Dificultad respiratoria,3.0,No,Sí,0,Administrado,Estable,37.4,128,44,99.0,Ausentes,1,,Media
+410702,DAP,Tarde,59,Niño,Dificultad respiratoria,11.9,No,Sí,0,Sin fiebre referida,Estable,36.9,102,27,97.0,Ausentes,1,,Media
+410703,PROP,Tarde,57,Niño,Dolor abdominal,35.0,No,Sí,0,Sin fiebre referida,Estable,36.9,97,22,98.0,Leves,3,,Baja
+410704,PROP,Tarde,37,Niño,Dolor abdominal,17.3,No,Sí,0,Sin fiebre referida,Estable,37.0,101,26,99.0,Ausentes,5,,Baja
+410705,PROP,Tarde,26,Niña,Fiebre,12.0,No,Sí,0,Administrado,Estable,38.5,99,28,99.0,Leves,4,HT-3134,Media
+410706,PROP,Tarde,5,Niña,Fiebre,40.1,No,Sí,0,Administrado,Estable,38.3,128,43,,Ausentes,0,,Baja
+410707,PROP,Noche,48,Niño,Traumatismo,3.5,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.0,120,19,97.0,Leves,5,,Alta
+410708,SEM,Tarde,167,Niño,Dolor abdominal,5.4,No,Sí,0,Sin fiebre referida,Estable,35.9,99,17,99.0,Leves,4,,Media
+410709,PROP,Tarde,11,Niño,Vómitos o diarrea,4.7,No,Sí,0,Sin fiebre referida,Estable,36.5,106,34,,Moderados-graves,2,,Media
+410710,PROP,,109,Niña,Erupción cutánea,12.7,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.9,99,21,97.0,Ausentes,7,,Alta
+410711,DAP,Tarde,40,Niño,Fiebre,10.7,No,No,1,Administrado,Estable,38.1,110,20,97.0,Ausentes,3,,Baja
+410712,PROP,Mañana,18,Niño,Dificultad respiratoria,28.8,No,Sí,0,No administrado,Un lado alterado,37.5,113,40,97.0,Moderados-graves,1,,Alta
+410713,DAP,Noche,16,Niña,Fiebre,18.1,No,Sí,0,Administrado,Estable,38.9,129,35,98.0,Ausentes,0,,Baja
+410714,PROP,Tarde,108,Niña,Fiebre,33.9,No,Sí,0,Administrado,Un lado alterado,38.6,108,25,98.0,Ausentes,2,,Alta
+410715,PROP,Mañana,29,Niña,Erupción cutánea,33.7,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,110,25,99.0,Ausentes,4,,Media
+410716,PROP,Noche,71,Niño,Erupción cutánea,15.7,No,Sí,0,Sin fiebre referida,Estable,36.6,81,15,98.0,Ausentes,0,HT-1253,Baja
+410717,PROP,Noche,30,Niño,Fiebre,72.9,No,Sí,0,Administrado,Estable,38.6,130,17,98.0,Ausentes,0,,Baja
+410718,PROP,Noche,10,Niña,Vómitos o diarrea,15.2,No,Sí,0,Administrado,Un lado alterado,39.6,150,40,98.0,Leves,5,,Alta
+410719,PROP,Mañana,27,Niña,Fiebre,16.8,No,Sí,0,No administrado,Estable,39.3,115,24,98.0,Leves,0,HT-5268,Baja
+410720,DAP,Tarde,72,Niña,Dificultad respiratoria,8.1,No,Sí,0,Sin fiebre referida,Estable,36.7,107,28,98.0,Ausentes,6,,Media
+410721,DAP,Tarde,4,Niño,Fiebre,13.0,No,No,0,Administrado,Estable,38.8,144,42,97.0,Ausentes,1,HT-8649,Baja
+410722,PROP,Tarde,20,Niño,Fiebre,13.6,No,Sí,0,Administrado,Estable,,99,27,98.0,Ausentes,1,,Baja
+410723,PROP,Tarde,6,Niño,Fiebre,,No,Sí,0,Administrado,Un lado alterado,39.3,157,47,98.0,Leves,5,,Media
+410724,PROP,Tarde,7,Niña,Vómitos o diarrea,,No,Sí,0,Sin fiebre referida,Un lado alterado,36.1,150,44,98.0,Leves,4,,Media
+410725,PROP,Mañana,45,Niño,Traumatismo,4.9,No,Sí,0,Sin fiebre referida,Un lado alterado,37.5,116,25,99.0,Ausentes,7,,Alta
+410726,PROP,Tarde,14,Niña,Fiebre,124.5,No,Sí,0,Administrado,Estable,38.3,128,38,,Ausentes,0,,Baja
+410727,SEM,Tarde,5,Niña,Vómitos o diarrea,10.2,No,Sí,0,No administrado,Estable,38.4,158,45,97.0,Leves,8,,Media
+410728,PROP,Tarde,78,Niña,Traumatismo,0.5,No,Sí,0,Sin fiebre referida,Estable,37.7,95,19,98.0,Ausentes,2,,Baja
+410729,PROP,Mañana,8,Niño,Fiebre,7.4,No,Sí,0,Administrado,Estable,38.9,153,43,98.0,Ausentes,2,,Baja
+410730,PROP,Noche,14,Niña,Dificultad respiratoria,15.4,No,Sí,0,Sin fiebre referida,Estable,36.8,115,43,99.0,Ausentes,1,,Baja
+410731,DAP,Mañana,8,Niño,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Estable,37.0,147,56,99.0,Ausentes,0,,Media
+410732,PROP,Noche,98,Niño,Fiebre,,No,No,1,No administrado,Estable,37.6,98,16,98.0,Ausentes,0,HT-1633,Baja
+410733,PROP,Mañana,53,Niña,Vómitos o diarrea,12.6,No,Sí,0,Sin fiebre referida,Estable,36.8,103,21,97.0,Leves,0,,Baja
+410734,PROP,Mañana,4,Niño,Dificultad respiratoria,20.9,No,Sí,0,Administrado,Un lado alterado,38.4,163,69,93.0,,1,,Alta
+410735,DAP,Tarde,14,Niña,Fiebre,6.9,No,Sí,0,No administrado,Estable,38.4,133,34,99.0,Ausentes,5,,Baja
+410736,PROP,Tarde,94,Niña,Vómitos o diarrea,102.4,No,Sí,0,Sin fiebre referida,Estable,36.7,85,12,97.0,Leves,0,,Baja
+410737,PROP,Mañana,20,Niño,Fiebre,2.4,No,Sí,1,No administrado,Dos o más lados alterados,39.2,154,33,99.0,Leves,6,,Alta
+410738,PROP,Tarde,26,Niña,Fiebre,11.0,No,Sí,0,Administrado,Estable,40.4,146,29,99.0,Leves,2,,Media
+410739,PROP,Tarde,167,Niña,Dolor abdominal,3.2,No,Sí,0,Sin fiebre referida,Estable,37.1,76,22,99.0,Ausentes,7,,Media
+410740,PROP,Tarde,1,Niña,Erupción cutánea,2.8,Sí,Sí,2,Sin fiebre referida,Un lado alterado,36.8,161,49,98.0,Ausentes,3,,Media
+410741,PROP,Noche,8,Niño,Fiebre,,No,Sí,0,No administrado,Estable,39.0,161,41,99.0,Ausentes,3,,Baja
+410742,DAP,Tarde,35,Niño,Dificultad respiratoria,12.9,Sí,Sí,0,Sin fiebre referida,Estable,,93,31,96.0,Ausentes,7,,Media
+410743,PROP,Mañana,17,Niño,Vómitos o diarrea,12.8,No,No,0,No administrado,Estable,38.4,115,28,99.0,Leves,4,,Baja
+410744,PROP,Tarde,0,Niña,Dolor abdominal,12.0,No,Sí,0,Sin fiebre referida,Estable,37.4,137,42,98.0,Ausentes,6,,Baja
+410745,SEM,Tarde,70,Niña,Vómitos o diarrea,4.8,No,Sí,0,Sin fiebre referida,Un lado alterado,36.8,105,24,97.0,Leves,1,,Alta
+410746,PROP,Mañana,17,Niño,Vómitos o diarrea,12.6,No,No,0,Sin fiebre referida,Estable,37.2,105,34,99.0,Ausentes,3,,Baja
+410747,SEM,Noche,10,Niño,Dificultad respiratoria,4.4,No,Sí,0,No administrado,Un lado alterado,39.2,152,64,96.0,Leves,1,,Alta
+410748,PROP,Tarde,1,Niña,Vómitos o diarrea,21.4,No,Sí,0,Sin fiebre referida,Estable,,130,49,99.0,Moderados-graves,0,,Media
+410749,PROP,Tarde,59,Niño,Dolor abdominal,10.5,No,Sí,0,Sin fiebre referida,Estable,37.4,90,23,99.0,Ausentes,7,,Baja
+410750,PROP,Tarde,17,Niño,Fiebre,6.2,No,Sí,0,Administrado,Un lado alterado,39.0,131,37,99.0,Ausentes,3,,Media
+410751,PROP,Tarde,25,Niño,Dificultad respiratoria,9.6,No,Sí,0,Administrado,Estable,40.2,139,38,95.0,Ausentes,4,,Alta
+410752,PROP,Tarde,79,Niña,Fiebre,40.1,No,Sí,0,Administrado,Estable,39.7,115,21,99.0,Leves,3,,Media
+410753,DAP,Tarde,8,Niño,Dificultad respiratoria,12.3,No,Sí,0,Sin fiebre referida,Estable,37.6,147,54,98.0,Leves,0,,Media
+410754,PROP,Mañana,88,Niño,Erupción cutánea,7.5,No,Sí,0,Sin fiebre referida,Estable,37.0,61,17,99.0,Ausentes,0,,Baja
+410755,PROP,Tarde,5,Niño,Fiebre,,No,Sí,0,No administrado,Estable,38.5,135,38,98.0,Ausentes,3,,Baja
+410756,PROP,Tarde,18,Niño,Fiebre,33.3,No,Sí,0,No administrado,Estable,38.9,126,34,99.0,Ausentes,5,,Baja
+410757,PROP,Noche,14,Niña,Fiebre,9.1,No,No,0,Administrado,Estable,,99,33,97.0,Ausentes,2,,Baja
+410758,PROP,Noche,61,Niña,Fiebre,8.0,No,Sí,0,No administrado,Estable,,89,18,99.0,Ausentes,0,,Baja
+410759,PROP,Noche,51,Niño,Traumatismo,5.3,No,Sí,0,Sin fiebre referida,Estable,37.6,75,17,98.0,Ausentes,3,,Baja
+410760,PROP,Noche,10,Niña,Fiebre,21.8,No,Sí,1,Administrado,Estable,40.0,160,40,99.0,Leves,4,,Media
+410761,PROP,Tarde,21,Niño,Fiebre,28.9,No,Sí,0,Administrado,Estable,37.8,104,33,97.0,Ausentes,1,HT-9043,Baja
+410762,SEM,Noche,5,Niño,Vómitos o diarrea,23.6,Sí,Sí,1,Sin fiebre referida,Dos o más lados alterados,,184,54,98.0,Moderados-graves,4,,Alta
+410763,PROP,Tarde,8,Niño,Dificultad respiratoria,18.9,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.5,161,77,90.0,Leves,3,,Alta
+410764,PROP,Noche,80,Niño,Traumatismo,1.3,No,Sí,0,Sin fiebre referida,Estable,36.9,101,22,98.0,Ausentes,9,,Media
+410765,PROP,Tarde,51,Niño,Fiebre,31.9,No,Sí,1,No administrado,Un lado alterado,37.5,107,25,98.0,Leves,0,,Media
+410766,PROP,Noche,25,Niña,Dificultad respiratoria,5.0,No,Sí,0,Sin fiebre referida,Un lado alterado,36.7,133,39,98.0,Leves,4,,Alta
+410767,PROP,Tarde,5,Niña,Fiebre,42.0,No,Sí,0,Administrado,Estable,38.8,163,36,,Leves,6,,Media
+410768,PROP,Noche,69,Niño,Dolor abdominal,28.5,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,103,25,98.0,Ausentes,2,,Media
+410769,PROP,Mañana,3,Niño,Fiebre,22.8,No,Sí,0,No administrado,Estable,38.0,131,44,98.0,Ausentes,0,,Baja
+410770,SEM,Tarde,5,Niño,Dificultad respiratoria,8.5,No,Sí,0,Administrado,Estable,38.4,161,64,98.0,Ausentes,2,,Alta
+410771,PROP,Noche,6,Niña,Traumatismo,3.9,No,Sí,0,Sin fiebre referida,Estable,,140,41,,Ausentes,6,,Media
+410772,PROP,Mañana,36,Niño,Fiebre,38.3,Sí,Sí,1,Administrado,Estable,39.9,110,20,99.0,Ausentes,1,,Media
+410773,SEM,Noche,10,Niña,Traumatismo,4.0,No,Sí,0,Sin fiebre referida,Estable,37.5,140,33,,Ausentes,7,,Media
+410774,PROP,Tarde,39,Niña,Fiebre,6.5,No,Sí,0,No administrado,Estable,40.4,111,25,99.0,Ausentes,3,,Baja
+410775,PROP,Tarde,75,Niño,Fiebre,4.4,No,Sí,0,No administrado,Estable,40.3,105,22,93.0,,3,,Media
+410776,PROP,Tarde,111,Niña,Erupción cutánea,6.4,No,Sí,0,Sin fiebre referida,Estable,37.1,87,13,98.0,Ausentes,2,,Baja
+410777,PROP,Tarde,31,Niña,Vómitos o diarrea,32.4,No,Sí,0,No administrado,Estable,,90,21,98.0,Leves,3,,Baja
+410778,PROP,Noche,18,Niña,Fiebre,10.4,No,Sí,0,No administrado,Estable,39.1,139,34,98.0,Leves,6,,Media
+410779,DAP,Tarde,14,Niña,Vómitos o diarrea,8.6,No,Sí,0,Sin fiebre referida,Estable,,129,39,99.0,Leves,4,,Baja
+410780,PROP,Tarde,28,Niño,Dificultad respiratoria,32.9,Sí,No,0,Sin fiebre referida,Estable,36.9,108,31,99.0,Ausentes,1,,Baja
+410781,PROP,Tarde,46,Niña,Fiebre,,No,Sí,0,No administrado,Estable,38.7,104,24,98.0,Ausentes,7,,Media
+410782,PROP,Tarde,85,Niña,Fiebre,12.7,No,Sí,0,Administrado,Estable,39.0,98,18,98.0,Ausentes,4,,Baja
+410783,DAP,Noche,34,Niño,Dificultad respiratoria,26.9,No,Sí,0,No administrado,Un lado alterado,39.1,106,32,99.0,Ausentes,1,,Media
+410784,PROP,Tarde,100,Niña,Dolor abdominal,15.0,Sí,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.2,109,17,99.0,Ausentes,4,,Alta
+410785,PROP,Noche,29,Niña,Fiebre,52.0,No,Sí,0,Administrado,Estable,37.4,85,24,98.0,Ausentes,2,,Baja
+410786,PROP,Mañana,17,Niña,Dolor abdominal,27.0,No,Sí,0,Sin fiebre referida,Estable,36.9,101,27,98.0,Ausentes,5,,Baja
+410787,PROP,Noche,11,Niño,Fiebre,40.3,No,Sí,0,Administrado,Estable,40.1,137,38,97.0,Leves,4,HT-9248,Baja
+410788,PROP,Tarde,128,Niño,Fiebre,24.2,No,Sí,0,No administrado,Estable,38.3,89,20,,Leves,5,,Media
+410789,PROP,Mañana,8,Niño,Vómitos o diarrea,7.8,No,Sí,0,Sin fiebre referida,Estable,36.3,134,36,98.0,Leves,3,,Baja
+410790,PROP,Tarde,17,Niña,Dolor abdominal,10.2,No,Sí,0,Sin fiebre referida,Un lado alterado,37.3,133,38,97.0,Leves,9,,Alta
+410791,DAP,Tarde,85,Niño,Erupción cutánea,27.3,No,Sí,0,Sin fiebre referida,Estable,37.0,94,15,99.0,Ausentes,1,,Baja
+410792,PROP,Mañana,1,Niña,Dolor abdominal,29.8,Sí,Sí,0,Sin fiebre referida,Estable,36.6,140,46,97.0,Ausentes,7,,Media
+410793,PROP,Tarde,48,Niño,Dificultad respiratoria,20.4,No,Sí,0,No administrado,Un lado alterado,38.9,121,25,99.0,Ausentes,0,,Media
+410794,PROP,Tarde,36,Niño,Dolor abdominal,20.9,No,Sí,0,Sin fiebre referida,Estable,37.8,130,24,97.0,Ausentes,6,,Media
+410795,PROP,Tarde,35,Niño,Dolor abdominal,17.2,No,Sí,0,Sin fiebre referida,Estable,37.1,102,22,98.0,Ausentes,6,,Media
+410796,SEM,Mañana,92,Niño,Dolor abdominal,96.7,No,Sí,0,Sin fiebre referida,Estable,37.9,86,21,98.0,Ausentes,6,,Media
+410797,PROP,Tarde,86,Niño,Traumatismo,0.5,No,Sí,3,Sin fiebre referida,Estable,36.9,64,15,99.0,Ausentes,5,,Media
+410798,PROP,Tarde,70,Niño,Fiebre,7.5,No,No,0,No administrado,Estable,38.6,91,23,,Ausentes,5,,Baja
+410799,DAP,Tarde,88,Niña,Traumatismo,3.0,No,Sí,0,Sin fiebre referida,Estable,36.8,94,14,98.0,Ausentes,3,,Baja
+410800,PROP,Tarde,11,Niña,Dificultad respiratoria,30.9,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.8,152,59,94.0,Leves,2,,Alta
+410801,PROP,Noche,11,Niña,Dificultad respiratoria,15.8,No,Sí,0,No administrado,Dos o más lados alterados,38.5,173,59,94.0,Leves,3,HT-6390,Alta
+410802,PROP,Tarde,23,Niño,Fiebre,29.5,No,Sí,0,No administrado,Estable,38.3,117,29,98.0,Ausentes,5,,Baja
+410803,PROP,Noche,10,Niño,Vómitos o diarrea,4.9,No,Sí,1,Sin fiebre referida,Estable,36.7,133,39,96.0,Moderados-graves,3,,Media
+410804,PROP,Mañana,18,Niña,Dificultad respiratoria,19.1,No,Sí,0,No administrado,Estable,38.0,119,42,99.0,Ausentes,0,,Baja
+410805,PROP,Mañana,53,Niña,Erupción cutánea,8.0,No,Sí,1,Sin fiebre referida,Estable,37.5,86,26,98.0,Ausentes,0,,Baja
+410806,PROP,,156,Niño,Dolor abdominal,35.9,No,Sí,0,Sin fiebre referida,Estable,36.7,76,22,99.0,Ausentes,4,,Baja
+410807,PROP,Mañana,24,Niño,Fiebre,25.0,No,Sí,0,No administrado,Estable,38.3,109,25,98.0,Ausentes,0,,Baja
+410808,DAP,Noche,2,Niña,Fiebre,15.2,No,Sí,0,No administrado,Estable,39.2,149,46,,Ausentes,2,,Media
+410809,PROP,Tarde,36,Niño,Fiebre,14.6,No,No,0,No administrado,Estable,38.2,112,24,98.0,Leves,2,,Baja
+410810,PROP,Tarde,6,Niña,Erupción cutánea,,No,Sí,0,Sin fiebre referida,Estable,36.6,116,40,99.0,Ausentes,2,,Baja
+410811,PROP,Noche,10,Niña,Vómitos o diarrea,42.0,No,Sí,0,Administrado,Estable,38.3,151,40,99.0,Leves,3,,Baja
+410812,PROP,Mañana,1,Niña,Vómitos o diarrea,22.8,No,Sí,0,Administrado,Estable,38.0,144,46,,Leves,3,,Alta
+410813,PROP,Tarde,31,Niño,Dolor abdominal,29.5,No,Sí,0,Sin fiebre referida,Estable,37.1,112,28,98.0,Ausentes,6,,Media
+410814,PROP,Tarde,43,Niño,Fiebre,72.2,No,Sí,0,Administrado,Un lado alterado,37.7,95,21,98.0,Ausentes,3,,Media
+410815,PROP,Tarde,20,Niño,Dificultad respiratoria,62.3,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,114,43,99.0,Leves,1,HT-9460,Alta
+410816,PROP,Noche,84,Niña,Traumatismo,3.9,No,Sí,0,Sin fiebre referida,Estable,37.9,80,20,99.0,Ausentes,4,,Baja
+410817,PROP,Noche,35,Niño,Erupción cutánea,34.5,No,Sí,0,Sin fiebre referida,Estable,36.7,108,26,99.0,Ausentes,0,HT-3037,Baja
+410818,PROP,Tarde,0,Niño,Dificultad respiratoria,12.3,Sí,Sí,0,Administrado,Estable,38.7,196,76,91.0,Ausentes,1,,Alta
+410819,PROP,Mañana,58,Niño,Traumatismo,2.3,No,Sí,0,Sin fiebre referida,Estable,37.1,96,23,97.0,Ausentes,6,,Media
+410820,PROP,Mañana,46,Niña,Vómitos o diarrea,,No,Sí,0,Sin fiebre referida,Estable,37.1,93,25,98.0,Ausentes,4,,Baja
+410821,PROP,Tarde,7,Niña,Vómitos o diarrea,5.9,No,Sí,0,Sin fiebre referida,Estable,37.1,149,39,99.0,Leves,5,,Media
+410822,PROP,Tarde,64,Niña,Dificultad respiratoria,,Sí,Sí,0,Administrado,Estable,38.5,84,20,99.0,Ausentes,1,,Media
+410823,PROP,Noche,58,Niña,Vómitos o diarrea,50.2,No,Sí,0,Sin fiebre referida,Estable,36.4,85,13,99.0,Leves,1,,Baja
+410824,PROP,Tarde,18,Niño,Erupción cutánea,15.4,No,Sí,0,Sin fiebre referida,Estable,36.2,118,32,97.0,Ausentes,0,,Baja
+410825,PROP,Mañana,27,Niña,Fiebre,,No,Sí,0,Administrado,Un lado alterado,39.4,115,28,96.0,Leves,5,,Alta
+410826,PROP,Noche,15,Niña,Erupción cutánea,8.9,No,Sí,1,Sin fiebre referida,Estable,37.3,111,38,99.0,Ausentes,1,,Baja
+410827,PROP,,4,Niño,Vómitos o diarrea,22.5,No,Sí,0,Administrado,Estable,38.3,132,45,,Leves,0,,Baja
+410828,PROP,Tarde,39,Niño,Fiebre,26.0,No,Sí,0,Administrado,Un lado alterado,39.7,147,31,99.0,Moderados-graves,1,,Alta
+410829,PROP,Tarde,3,Niña,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Estable,36.9,135,57,99.0,Leves,2,,Baja
+410830,PROP,Noche,17,Niño,Fiebre,14.1,No,Sí,0,No administrado,Estable,38.5,122,29,98.0,Ausentes,1,,Baja
+410831,PROP,Mañana,62,Niña,Traumatismo,4.9,Sí,Sí,1,Sin fiebre referida,Un lado alterado,37.0,115,22,98.0,Ausentes,7,,Alta
+410832,DAP,Tarde,41,Niña,Vómitos o diarrea,9.6,No,Sí,0,Sin fiebre referida,Estable,,101,29,99.0,Leves,0,,Media
+410833,SEM,Mañana,38,Niña,Fiebre,12.9,No,Sí,0,No administrado,Estable,38.6,125,27,98.0,Ausentes,0,,Baja
+410834,PROP,Mañana,24,Niño,Fiebre,3.3,No,Sí,0,Administrado,Estable,39.9,123,23,99.0,Ausentes,3,,Baja
+410835,PROP,Mañana,2,Niño,Fiebre,95.4,No,Sí,0,No administrado,Estable,39.6,172,44,99.0,,1,,Alta
+410836,PROP,Mañana,13,Niña,Dificultad respiratoria,9.8,No,Sí,0,Administrado,Estable,40.0,139,44,,Ausentes,4,,Media
+410837,PROP,Mañana,5,Niño,Fiebre,12.7,No,Sí,0,Administrado,Estable,39.4,149,38,98.0,,0,,Baja
+410838,DAP,Tarde,70,Niña,Traumatismo,2.2,No,Sí,0,Sin fiebre referida,Estable,36.7,78,17,98.0,Ausentes,10,,Media
+410839,PROP,Tarde,22,Niño,Erupción cutánea,12.4,No,Sí,0,Sin fiebre referida,Estable,36.8,111,25,99.0,Ausentes,1,,Baja
+410840,PROP,Tarde,29,Niña,Fiebre,38.4,No,Sí,1,Administrado,Un lado alterado,37.7,104,26,99.0,Ausentes,2,HT-6343,Media
+410841,PROP,Tarde,25,Niña,Dificultad respiratoria,39.0,No,Sí,0,No administrado,Estable,37.9,92,37,98.0,Ausentes,0,,Baja
+410842,DAP,Tarde,94,Niño,Fiebre,52.6,No,Sí,0,Administrado,Un lado alterado,38.5,112,20,99.0,Ausentes,5,,Alta
+410843,PROP,Tarde,18,Niña,Vómitos o diarrea,26.5,No,Sí,0,Sin fiebre referida,Estable,37.1,138,28,99.0,Moderados-graves,1,,Media
+410844,PROP,Noche,14,Niña,Fiebre,27.9,No,Sí,0,Administrado,Un lado alterado,39.9,133,35,98.0,Ausentes,1,HT-1972,Media
+410845,PROP,Tarde,18,Niña,Vómitos o diarrea,44.6,Sí,Sí,0,Sin fiebre referida,Estable,36.9,106,29,98.0,Leves,3,,Media
+410846,PROP,Mañana,51,Niña,Traumatismo,3.3,No,Sí,0,Sin fiebre referida,Estable,35.8,72,16,99.0,Ausentes,4,,Baja
+410847,PROP,Tarde,21,Niño,Fiebre,25.1,No,Sí,0,No administrado,Estable,37.8,117,35,98.0,Ausentes,2,,Baja
+410848,PROP,Tarde,106,Niño,Dolor abdominal,8.7,No,Sí,0,Sin fiebre referida,Estable,37.1,82,11,99.0,Ausentes,4,,Baja
+410849,PROP,Noche,84,Niño,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Estable,36.3,77,23,98.0,Ausentes,4,,Baja
+410850,SEM,Noche,4,Niña,Dificultad respiratoria,16.0,Sí,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.7,168,66,95.0,Moderados-graves,5,,Alta
+410851,DAP,Tarde,19,Niño,Vómitos o diarrea,35.6,No,No,0,Sin fiebre referida,Estable,36.7,111,31,98.0,Leves,1,,Baja
+410852,DAP,Noche,9,Niño,Dificultad respiratoria,5.8,No,Sí,0,Administrado,Un lado alterado,37.9,148,57,95.0,Leves,5,,Alta
+410853,PROP,Tarde,49,Niña,Traumatismo,5.2,No,Sí,1,Sin fiebre referida,Estable,36.3,108,21,98.0,Ausentes,6,,Baja
+410854,PROP,Mañana,38,Niña,Traumatismo,2.6,Sí,Sí,1,Sin fiebre referida,Un lado alterado,37.4,112,26,98.0,Leves,10,,Alta
+410855,PROP,Tarde,71,Niño,Dificultad respiratoria,3.3,No,Sí,0,Administrado,Un lado alterado,,85,24,91.0,Ausentes,1,,Alta
+410856,PROP,Mañana,146,Niña,Dolor abdominal,30.1,No,Sí,0,Sin fiebre referida,Estable,37.0,83,17,98.0,Ausentes,3,,Baja
+410857,PROP,Tarde,85,Niño,Dolor abdominal,5.1,No,Sí,0,Sin fiebre referida,Estable,36.1,79,18,97.0,Leves,7,,Media
+410858,PROP,Tarde,17,Niña,Dificultad respiratoria,5.5,No,Sí,0,Administrado,Estable,38.4,110,41,99.0,Ausentes,1,,Baja
+410859,PROP,Tarde,49,Niño,Dificultad respiratoria,6.0,No,Sí,0,Sin fiebre referida,Un lado alterado,37.2,116,30,99.0,Ausentes,6,HT-6613,Alta
+410860,SEM,,108,Niño,Traumatismo,2.9,No,Sí,0,Sin fiebre referida,Estable,36.4,66,13,98.0,Ausentes,3,,Baja
+410861,PROP,Tarde,24,Niño,Traumatismo,5.3,No,Sí,0,Sin fiebre referida,Estable,36.1,121,28,97.0,Ausentes,5,,Baja
+410862,PROP,Mañana,73,Niño,Dificultad respiratoria,,No,Sí,0,Sin fiebre referida,Estable,37.0,92,29,97.0,Ausentes,1,,Media
+410863,PROP,Tarde,12,Niña,Dificultad respiratoria,35.1,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.6,148,45,99.0,Ausentes,2,,Alta
+410864,PROP,Mañana,18,Niño,Erupción cutánea,11.2,No,Sí,0,Sin fiebre referida,Estable,37.6,88,32,98.0,Ausentes,3,,Baja
+410865,PROP,Tarde,102,Niño,Vómitos o diarrea,,No,Sí,0,Sin fiebre referida,Estable,36.8,76,15,98.0,Ausentes,0,,Baja
+410866,DAP,Mañana,5,Niña,Dificultad respiratoria,27.1,No,Sí,0,Sin fiebre referida,Estable,37.5,130,56,98.0,Ausentes,1,,Media
+410867,PROP,Mañana,8,Niño,Dificultad respiratoria,14.6,No,Sí,0,Administrado,Estable,39.1,174,51,98.0,Moderados-graves,3,,Alta
+410868,DAP,Mañana,2,Niña,Fiebre,17.1,No,Sí,0,Administrado,Un lado alterado,39.1,158,46,98.0,Leves,1,,Alta
+410869,PROP,Tarde,5,Niño,Traumatismo,14.0,No,Sí,0,Sin fiebre referida,Un lado alterado,36.4,164,52,,Ausentes,3,,Media
+410870,PROP,Tarde,106,Niña,Fiebre,21.8,No,Sí,0,Administrado,Estable,39.6,96,19,97.0,Ausentes,2,,Baja
+410871,PROP,Mañana,39,Niño,Traumatismo,3.9,No,No,0,Sin fiebre referida,Estable,37.3,101,25,96.0,Ausentes,4,,Baja
+410872,PROP,Tarde,6,Niña,Dificultad respiratoria,6.3,No,Sí,0,No administrado,Dos o más lados alterados,39.6,164,59,96.0,Ausentes,2,,Alta
+410873,PROP,Tarde,49,Niño,Vómitos o diarrea,5.6,No,Sí,0,Sin fiebre referida,Estable,37.1,92,21,99.0,Ausentes,1,,Baja
+410874,PROP,Tarde,8,Niña,Vómitos o diarrea,25.1,No,Sí,0,Sin fiebre referida,Un lado alterado,37.0,145,43,99.0,Moderados-graves,4,,Alta
+410875,PROP,Tarde,19,Niña,Dificultad respiratoria,6.4,No,Sí,0,Administrado,Estable,37.9,114,38,98.0,Ausentes,5,,Media
+410876,PROP,Noche,4,Niño,Fiebre,36.1,No,Sí,0,Administrado,Estable,38.8,134,45,99.0,,3,,Baja
+410877,PROP,Tarde,77,Niño,Vómitos o diarrea,17.1,No,Sí,1,No administrado,Estable,39.5,96,24,98.0,Ausentes,0,,Media
+410878,PROP,Tarde,79,Niño,Dificultad respiratoria,17.1,No,Sí,0,Sin fiebre referida,Estable,36.7,89,34,95.0,Ausentes,4,,Alta
+410879,DAP,Mañana,29,Niña,Fiebre,22.7,No,Sí,0,No administrado,Estable,39.4,140,32,96.0,Moderados-graves,3,,Alta
+410880,PROP,Tarde,97,Niña,Fiebre,57.9,No,Sí,0,Administrado,Dos o más lados alterados,38.1,123,21,,Moderados-graves,4,,Alta
+410881,PROP,Mañana,93,Niña,Fiebre,129.9,No,Sí,2,No administrado,Un lado alterado,40.5,132,20,98.0,Leves,6,,Alta
+410882,DAP,Tarde,31,Niña,Fiebre,61.5,Sí,No,0,Administrado,Estable,38.2,117,24,,Ausentes,4,HT-6374,Media
+410883,PROP,Tarde,145,Niña,Dificultad respiratoria,5.6,No,Sí,0,Sin fiebre referida,Estable,36.1,78,22,99.0,Ausentes,2,HT-7054,Media
+410884,PROP,Mañana,94,Niña,Fiebre,18.0,No,No,1,Administrado,Estable,37.5,76,10,99.0,Ausentes,1,,Baja
+410885,SEM,Mañana,49,Niño,Traumatismo,2.5,Sí,Sí,2,Sin fiebre referida,Un lado alterado,37.3,102,26,99.0,Ausentes,4,,Alta
+410886,PROP,Tarde,31,Niño,Fiebre,31.7,No,No,0,Administrado,Estable,38.4,125,25,98.0,Ausentes,2,,Baja
+410887,PROP,Tarde,72,Niño,Traumatismo,2.7,No,Sí,0,Sin fiebre referida,Estable,36.5,88,12,97.0,Ausentes,2,,Baja
+410888,DAP,Noche,21,Niño,Fiebre,17.0,No,Sí,1,Administrado,Estable,39.6,133,35,99.0,Ausentes,0,,Media
+410889,PROP,Tarde,68,Niña,Dificultad respiratoria,64.0,No,Sí,0,Administrado,Estable,39.9,103,31,99.0,Ausentes,0,,Media
+410890,PROP,Noche,57,Niño,Fiebre,20.1,No,Sí,0,Administrado,Estable,38.0,97,17,97.0,Ausentes,1,,Baja
+410891,PROP,Tarde,42,Niño,Dificultad respiratoria,55.9,No,Sí,1,Sin fiebre referida,Estable,37.0,96,34,98.0,Leves,1,,Media
+410892,PROP,Mañana,34,Niña,Fiebre,19.2,No,Sí,1,Administrado,Estable,38.2,111,24,98.0,Ausentes,2,,Baja
+410893,PROP,Mañana,8,Niña,Dificultad respiratoria,17.4,No,Sí,0,Sin fiebre referida,Un lado alterado,35.9,161,55,,Leves,3,,Alta
+410894,PROP,Tarde,166,Niño,Fiebre,40.3,No,Sí,0,Administrado,Dos o más lados alterados,39.4,113,20,99.0,Ausentes,6,,Alta
+410895,PROP,Tarde,64,Niña,Traumatismo,65.4,No,No,0,Sin fiebre referida,Estable,36.9,86,22,98.0,Ausentes,4,,Baja
+410896,PROP,Noche,3,Niño,Dificultad respiratoria,10.4,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.8,148,69,95.0,Leves,1,,Alta
+410897,PROP,Noche,3,Niña,Traumatismo,,No,Sí,0,Sin fiebre referida,Un lado alterado,37.2,160,45,98.0,Ausentes,8,,Media
+410898,PROP,Tarde,13,Niña,Dolor abdominal,28.4,No,Sí,0,Sin fiebre referida,Estable,37.1,117,29,99.0,Ausentes,6,,Media
+410899,PROP,Tarde,10,Niño,Dolor abdominal,20.7,No,Sí,0,Sin fiebre referida,Estable,36.1,123,35,98.0,Ausentes,8,,Media
+410900,PROP,Mañana,26,Niño,Fiebre,67.9,No,Sí,0,Administrado,Estable,39.1,138,32,97.0,Ausentes,1,,Media
+410901,PROP,Tarde,37,Niño,Dificultad respiratoria,8.9,No,No,1,Administrado,Estable,,110,32,98.0,Leves,0,,Media
+410902,PROP,Mañana,60,Niño,Traumatismo,4.5,No,Sí,0,Sin fiebre referida,Estable,37.3,87,20,97.0,Ausentes,8,,Media
+410903,SEM,Tarde,135,Niño,Vómitos o diarrea,18.4,No,Sí,0,Sin fiebre referida,Un lado alterado,37.2,98,19,99.0,Moderados-graves,5,,Alta
+410904,PROP,Noche,37,Niña,Erupción cutánea,11.9,No,Sí,0,Sin fiebre referida,Estable,36.6,106,25,99.0,Ausentes,0,,Baja
+410905,PROP,Noche,60,Niña,Fiebre,10.6,No,Sí,0,No administrado,Estable,38.4,77,17,98.0,Ausentes,3,,Baja
+410906,PROP,Noche,10,Niño,Vómitos o diarrea,10.6,No,No,0,Sin fiebre referida,Estable,37.1,120,37,98.0,Ausentes,0,,Baja
+410907,PROP,Tarde,45,Niño,Traumatismo,4.6,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.0,103,20,97.0,,8,,Alta
+410908,PROP,Tarde,86,Niño,Erupción cutánea,16.9,No,Sí,1,Sin fiebre referida,Estable,36.6,87,20,99.0,,3,,Baja
+410909,PROP,Tarde,12,Niño,Dificultad respiratoria,10.9,No,Sí,0,Sin fiebre referida,Estable,36.3,137,47,99.0,Ausentes,1,,Media
+410910,PROP,Tarde,16,Niña,Vómitos o diarrea,6.3,No,Sí,1,Sin fiebre referida,Estable,37.1,101,29,97.0,Moderados-graves,2,,Media
+410911,PROP,Tarde,26,Niña,Vómitos o diarrea,12.1,No,Sí,0,Administrado,Estable,39.5,134,29,98.0,Leves,0,,Media
+410912,PROP,Noche,13,Niña,Dificultad respiratoria,,No,Sí,0,Administrado,Un lado alterado,39.4,153,49,95.0,Ausentes,0,,Alta
+410913,PROP,,12,Niña,Fiebre,17.0,No,Sí,0,Administrado,Estable,39.7,162,35,99.0,Ausentes,0,,Media
+410914,PROP,Mañana,0,Niño,Fiebre,26.2,Sí,Sí,1,Administrado,Estable,39.2,187,55,98.0,Ausentes,3,,Alta
+410915,PROP,Tarde,162,Niña,Fiebre,,No,Sí,0,Administrado,Estable,38.7,102,20,98.0,Leves,3,,Baja
+410916,SEM,Mañana,15,Niña,Dificultad respiratoria,2.9,No,Sí,0,Sin fiebre referida,Estable,36.3,120,49,98.0,Ausentes,4,,Alta
+410917,PROP,Tarde,22,Niño,Fiebre,8.0,No,Sí,0,Administrado,Estable,38.6,126,30,98.0,Leves,3,,Media
+410918,DAP,Mañana,41,Niña,Traumatismo,2.2,No,Sí,0,Sin fiebre referida,Estable,36.7,95,26,98.0,Ausentes,7,,Media
+410919,PROP,Noche,55,Niña,Dificultad respiratoria,44.0,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.6,114,33,99.0,Ausentes,5,,Alta
+410920,PROP,Noche,16,Niño,Dolor abdominal,19.3,No,Sí,0,Sin fiebre referida,Estable,36.6,116,32,99.0,Ausentes,4,,Baja
+410921,PROP,Mañana,71,Niño,Dolor abdominal,13.8,No,Sí,0,Sin fiebre referida,Estable,36.8,104,18,98.0,Ausentes,3,,Baja
+410922,PROP,Noche,23,Niño,Dificultad respiratoria,7.6,No,Sí,0,Administrado,Un lado alterado,38.2,125,39,99.0,,1,,Alta
+410923,PROP,Tarde,39,Niña,Vómitos o diarrea,15.3,No,Sí,0,No administrado,Estable,38.4,96,23,98.0,Ausentes,2,,Baja
+410924,PROP,Noche,46,Niño,Vómitos o diarrea,27.6,No,No,0,Sin fiebre referida,Estable,36.6,94,24,97.0,Leves,3,,Baja
+410925,PROP,Tarde,34,Niño,Vómitos o diarrea,48.7,No,Sí,0,Sin fiebre referida,Estable,37.5,109,26,99.0,Ausentes,0,,Baja
+410926,PROP,Mañana,167,Niño,Vómitos o diarrea,1.5,No,Sí,0,Sin fiebre referida,Estable,37.2,101,19,99.0,Leves,4,,Media
+410927,PROP,Tarde,103,Niña,Traumatismo,18.2,No,No,0,Sin fiebre referida,Estable,,69,14,99.0,Ausentes,5,,Baja
+410928,DAP,Tarde,45,Niño,Erupción cutánea,54.7,No,Sí,0,Sin fiebre referida,Estable,37.1,93,20,99.0,Ausentes,0,,Baja
+410929,PROP,Mañana,36,Niña,Dificultad respiratoria,14.7,No,Sí,0,Sin fiebre referida,Estable,36.5,109,33,99.0,Ausentes,0,,Baja
+410930,PROP,Noche,33,Niña,Dolor abdominal,17.0,No,No,0,Sin fiebre referida,Estable,37.1,83,22,99.0,Ausentes,4,,Baja
+410931,PROP,Tarde,26,Niño,Dificultad respiratoria,67.1,No,Sí,1,No administrado,Estable,38.3,108,35,97.0,Ausentes,5,,Media
+410932,PROP,Tarde,13,Niño,Fiebre,54.8,No,Sí,0,No administrado,Estable,37.7,106,32,99.0,Moderados-graves,0,,Media
+410933,PROP,Noche,28,Niño,Fiebre,38.7,No,Sí,0,No administrado,Estable,39.2,114,21,98.0,Ausentes,3,,Baja
+410934,PROP,,21,Niño,Dificultad respiratoria,5.5,No,Sí,2,Sin fiebre referida,Estable,37.3,125,38,98.0,Ausentes,0,,Media
+410935,PROP,Noche,21,Niña,Vómitos o diarrea,8.6,No,Sí,1,Sin fiebre referida,Estable,37.4,95,29,98.0,Moderados-graves,0,,Media
+410936,PROP,Tarde,67,Niño,Dificultad respiratoria,26.2,Sí,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.2,84,29,95.0,Leves,5,HT-1423,Alta
+410937,PROP,Noche,15,Niña,Fiebre,63.2,No,Sí,0,No administrado,Dos o más lados alterados,40.5,170,36,99.0,Ausentes,0,HT-5498,Alta
+410938,SEM,Tarde,33,Niña,Dificultad respiratoria,10.4,No,No,0,Sin fiebre referida,Un lado alterado,36.5,114,38,95.0,Ausentes,2,,Alta
+410939,PROP,Tarde,30,Niña,Traumatismo,3.0,Sí,Sí,0,Sin fiebre referida,Un lado alterado,37.3,132,31,99.0,Ausentes,4,,Alta
+410940,PROP,Mañana,67,Niño,Fiebre,,No,Sí,0,Administrado,Estable,39.5,103,13,99.0,Ausentes,2,,Baja
+410941,PROP,Mañana,118,Niña,Dolor abdominal,7.1,No,Sí,0,Sin fiebre referida,Estable,36.3,90,24,99.0,Ausentes,8,,Media
+410942,PROP,Noche,1,Niña,Dolor abdominal,8.2,No,No,0,Sin fiebre referida,Estable,37.2,142,44,98.0,Ausentes,4,,Baja
+410943,PROP,Noche,24,Niña,Fiebre,,No,No,0,No administrado,Estable,39.8,116,24,99.0,Ausentes,0,,Baja
+410944,PROP,Noche,139,Niño,Dificultad respiratoria,28.5,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,36.9,115,29,97.0,Ausentes,2,,Alta
+410945,PROP,Tarde,16,Niña,Vómitos o diarrea,2.8,No,Sí,0,Sin fiebre referida,Estable,37.6,95,34,98.0,Leves,2,,Baja
+410946,PROP,Mañana,49,Niño,Dolor abdominal,13.8,No,Sí,0,Sin fiebre referida,Estable,37.3,102,22,97.0,Ausentes,5,HT-4871,Baja
+410947,PROP,Mañana,9,Niña,Fiebre,115.8,No,Sí,0,Administrado,Estable,37.8,115,40,98.0,Ausentes,0,,Baja
+410948,DAP,Tarde,69,Niño,Dolor abdominal,9.1,No,Sí,0,Sin fiebre referida,Dos o más lados alterados,37.0,118,26,99.0,Leves,6,HT-0772,Alta
+410949,PROP,Noche,40,Niña,Dolor abdominal,70.8,No,Sí,1,Sin fiebre referida,Estable,36.4,93,28,99.0,Ausentes,4,,Baja
+410950,PROP,Tarde,7,Niño,Fiebre,17.4,No,Sí,0,Administrado,Un lado alterado,38.4,151,42,,,0,,Media
+410951,PROP,Tarde,15,Niña,Dificultad respiratoria,4.9,No,Sí,1,Administrado,Estable,38.2,117,44,,Ausentes,1,,Baja
+410952,PROP,Tarde,51,Niño,Erupción cutánea,4.8,No,No,1,Sin fiebre referida,Estable,36.1,108,18,99.0,Ausentes,1,,Baja
+410953,PROP,Tarde,63,Niña,Dolor abdominal,4.6,No,Sí,0,Sin fiebre referida,Estable,36.6,70,19,98.0,Ausentes,8,,Media
+410954,PROP,Tarde,24,Niño,Dificultad respiratoria,36.5,No,Sí,0,Sin fiebre referida,Estable,36.9,105,29,97.0,Ausentes,0,,Baja
+410955,PROP,Noche,20,Niña,Vómitos o diarrea,22.0,No,No,0,Administrado,Estable,39.5,137,32,,Moderados-graves,2,,Media
+410956,DAP,Tarde,96,Niña,Erupción cutánea,8.1,No,Sí,0,Sin fiebre referida,Estable,36.4,92,18,96.0,Ausentes,2,HT-2821,Baja
+410957,PROP,Noche,7,Niño,Fiebre,17.5,No,Sí,0,Administrado,Estable,38.7,137,38,99.0,Ausentes,1,,Baja
+410958,PROP,,58,Niño,Traumatismo,2.5,No,Sí,0,Sin fiebre referida,Estable,36.7,81,24,99.0,Ausentes,6,,Baja
+410959,PROP,Noche,31,Niña,Dificultad respiratoria,53.2,Sí,Sí,1,Sin fiebre referida,Un lado alterado,36.8,102,35,97.0,Ausentes,0,,Alta
+410960,PROP,Tarde,65,Niña,Vómitos o diarrea,15.4,Sí,Sí,1,Sin fiebre referida,Un lado alterado,36.5,102,20,99.0,Moderados-graves,5,HT-7175,Alta
+410961,PROP,Mañana,42,Niña,Dificultad respiratoria,32.5,Sí,Sí,0,No administrado,Estable,38.5,117,28,99.0,Ausentes,2,,Media
+410962,PROP,Tarde,31,Niño,Erupción cutánea,15.6,No,Sí,0,Sin fiebre referida,Estable,36.8,97,24,97.0,Ausentes,0,,Baja
+410963,PROP,Mañana,12,Niño,Fiebre,41.7,No,Sí,1,Administrado,Estable,37.8,136,39,99.0,Leves,4,,Baja
+410964,PROP,Tarde,5,Niña,Fiebre,44.9,No,Sí,0,No administrado,Estable,37.2,124,45,98.0,Leves,1,,Baja
+410965,PROP,Mañana,76,Niño,Traumatismo,1.4,No,Sí,0,Sin fiebre referida,Estable,37.6,82,18,97.0,Ausentes,6,,Baja
+410966,PROP,Tarde,71,Niño,Dolor abdominal,7.4,No,Sí,0,Sin fiebre referida,Estable,36.5,87,13,96.0,,5,HT-7647,Media
+410967,PROP,Tarde,5,Niña,Dificultad respiratoria,31.2,No,Sí,0,Sin fiebre referida,Un lado alterado,36.9,149,56,99.0,Ausentes,5,,Media
+410968,PROP,Noche,7,Niño,Fiebre,17.0,No,Sí,0,Administrado,Estable,39.9,142,43,97.0,Ausentes,0,,Baja
+410969,PROP,Tarde,16,Niño,Dificultad respiratoria,12.0,No,Sí,0,No administrado,Estable,37.4,110,44,99.0,Ausentes,2,,Media
+410970,PROP,Noche,53,Niño,Dolor abdominal,25.4,No,Sí,0,Sin fiebre referida,Estable,37.0,72,26,99.0,Ausentes,5,,Baja
+410971,PROP,Tarde,61,Niño,Erupción cutánea,16.8,No,Sí,0,Sin fiebre referida,Estable,37.3,80,22,,Ausentes,0,,Baja
+410972,PROP,Tarde,29,Niño,Fiebre,56.3,No,Sí,0,No administrado,Estable,38.3,87,23,98.0,Ausentes,2,,Baja
+410973,PROP,Tarde,167,Niño,Dificultad respiratoria,66.0,No,Sí,0,Sin fiebre referida,Estable,36.6,73,28,96.0,Ausentes,3,,Media
+410974,PROP,Tarde,7,Niño,Fiebre,7.6,No,Sí,0,Administrado,Estable,37.6,136,40,,Leves,4,,Baja
+410975,PROP,Tarde,52,Niño,Fiebre,6.5,No,Sí,0,No administrado,Estable,,91,17,,Ausentes,2,HT-1539,Baja
+410976,DAP,Mañana,31,Niña,Vómitos o diarrea,9.8,No,Sí,0,Sin fiebre referida,Estable,36.9,99,26,98.0,Ausentes,1,,Baja
+410977,PROP,Mañana,86,Niño,Dolor abdominal,28.9,No,Sí,0,Sin fiebre referida,Estable,36.8,110,20,98.0,Moderados-graves,5,,Media
+410978,SEM,Noche,6,Niña,Dificultad respiratoria,41.9,No,Sí,0,Administrado,Estable,39.1,148,55,99.0,Ausentes,3,,Media
+410979,DAP,Mañana,15,Niña,Dificultad respiratoria,33.3,No,Sí,0,Sin fiebre referida,Estable,37.2,104,41,99.0,Ausentes,0,,Baja
+410980,SEM,Mañana,9,Niña,Dificultad respiratoria,27.7,No,Sí,0,No administrado,Un lado alterado,39.8,160,59,98.0,Ausentes,7,,Alta
+410981,DAP,Tarde,15,Niña,Dificultad respiratoria,11.7,No,Sí,1,Administrado,Estable,39.5,136,56,96.0,Leves,5,,Alta
+410982,PROP,Tarde,62,Niña,Fiebre,5.8,No,Sí,0,No administrado,Estable,38.5,107,21,99.0,Ausentes,3,,Baja
+410983,PROP,Tarde,24,Niño,Vómitos o diarrea,,No,Sí,0,Sin fiebre referida,Estable,37.0,91,26,98.0,Leves,0,,Baja
+410984,PROP,Mañana,18,Niño,Vómitos o diarrea,9.1,No,Sí,0,Administrado,Estable,39.3,136,31,98.0,Moderados-graves,1,,Media
+410985,PROP,,10,Niña,Fiebre,35.5,No,Sí,1,Administrado,Un lado alterado,40.5,163,45,98.0,Ausentes,4,,Alta
+410986,PROP,Mañana,21,Niño,Vómitos o diarrea,19.6,No,Sí,0,Sin fiebre referida,Estable,37.4,115,30,98.0,Moderados-graves,1,,Media
+410987,PROP,Noche,22,Niño,Vómitos o diarrea,28.2,No,Sí,0,Sin fiebre referida,Estable,,95,32,96.0,Leves,0,,Baja
+410988,PROP,Mañana,9,Niña,Vómitos o diarrea,15.2,No,Sí,0,Sin fiebre referida,Estable,36.1,128,42,98.0,Leves,6,,Media
+410989,PROP,,6,Niña,Erupción cutánea,13.8,No,Sí,0,Sin fiebre referida,Estable,36.9,120,43,98.0,Ausentes,3,,Baja
+410990,SEM,Mañana,74,Niño,Fiebre,10.9,No,Sí,0,No administrado,Dos o más lados alterados,39.1,115,22,97.0,Ausentes,3,,Alta
+410991,PROP,Mañana,16,Niño,Vómitos o diarrea,33.6,Sí,Sí,0,Sin fiebre referida,Estable,36.9,122,35,99.0,Ausentes,0,,Media
+410992,PROP,Tarde,8,Niño,Dificultad respiratoria,20.7,No,Sí,0,Sin fiebre referida,Estable,36.7,124,52,99.0,Ausentes,3,,Media
+410993,DAP,Mañana,51,Niña,Traumatismo,2.9,No,Sí,0,Sin fiebre referida,Estable,37.0,91,22,98.0,Ausentes,5,,Media
+410994,PROP,Mañana,55,Niño,Dolor abdominal,19.0,No,No,0,Sin fiebre referida,Un lado alterado,37.1,112,27,98.0,Leves,9,,Alta
+410995,PROP,Tarde,28,Niño,Fiebre,20.9,No,Sí,0,No administrado,Estable,39.5,114,30,97.0,Ausentes,4,,Baja
+410996,PROP,Mañana,28,Niño,Fiebre,89.3,No,Sí,1,No administrado,Estable,39.1,125,25,99.0,Ausentes,0,,Baja
+410997,DAP,Tarde,35,Niña,Dolor abdominal,4.1,No,Sí,0,Sin fiebre referida,Estable,36.4,99,25,99.0,Ausentes,4,,Baja
+410998,DAP,Tarde,9,Niño,Vómitos o diarrea,45.8,No,Sí,0,Sin fiebre referida,Estable,36.7,142,37,98.0,Moderados-graves,2,,Media
+410999,PROP,Tarde,111,Niño,Traumatismo,1.6,No,Sí,0,Sin fiebre referida,Estable,36.8,88,23,98.0,Ausentes,6,,Media
+411000,PROP,Mañana,79,Niña,Vómitos o diarrea,3.8,No,Sí,0,Sin fiebre referida,Estable,37.0,101,22,97.0,Leves,4,,Media
